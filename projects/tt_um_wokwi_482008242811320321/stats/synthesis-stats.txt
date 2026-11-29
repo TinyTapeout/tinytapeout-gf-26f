@@ -1,0 +1,90 @@
+96. Printing statistics.
+
+=== and_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        3        - wires
+        3        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        1   17.562 cells
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__and2_1
+
+   Chip area for module '\and_cell': 17.561600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== not_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        2        - wires
+        2        - wire bits
+        2        - public wires
+        2        - public wire bits
+        2        - ports
+        2        - port bits
+        1    8.781 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+   Chip area for module '\not_cell': 8.780800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_wokwi_482008242811320321 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       26        - wires
+       61        - wire bits
+       26        - public wires
+       61        - public wire bits
+        8        - ports
+       43        - port bits
+       24   215.13 cells
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       23  201.958   gf180mcu_fd_sc_mcu7t5v0__tiel
+       18        - submodules
+        1        -   and_cell
+       17        -   not_cell
+
+   Chip area for module '\tt_um_wokwi_482008242811320321': 215.129600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       42  381.965 tt_um_wokwi_482008242811320321
+        1   17.562 and_cell
+        1    8.781 not_cell
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       63        - wires
+       98        - wire bits
+       63        - public wires
+       98        - public wire bits
+       45        - ports
+       80        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+       42  381.965 cells
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       17  149.274   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       23  201.958   gf180mcu_fd_sc_mcu7t5v0__tiel
+       18  166.835 submodules
+        1   17.562   and_cell
+       17  149.274   not_cell
+
+   Chip area for top module '\tt_um_wokwi_482008242811320321': 381.964800
+     of which used for sequential elements: 0.000000 (0.00%)
+
