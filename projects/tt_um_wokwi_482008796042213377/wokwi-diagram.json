@@ -1,0 +1,2699 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -94.5,
+      "attrs": {},
+      "rotate": 90
+    },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clock1",
+      "top": -355.2,
+      "left": -115.2,
+      "attrs": {
+        "frequency": "2"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr2",
+      "top": -76.8,
+      "left": 2165.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr1",
+      "top": -229.64,
+      "left": -115.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -183.24,
+      "left": 2152.28,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw2",
+      "top": -370,
+      "left": -35.3,
+      "attrs": {
+        "value": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -349,
+      "left": 19.2,
+      "attrs": {
+        "color": "grey",
+        "label": "Step",
+        "bounce": "0",
+        "key": "s"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr3",
+      "top": -373.64,
+      "left": 105.6,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -228.13,
+      "left": 4.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -301,
+      "left": -134.4,
+      "attrs": {
+        "color": "grey",
+        "label": "RESET",
+        "bounce": "0",
+        "key": "r"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd1",
+      "top": -259.2,
+      "left": -163.8,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -208.93,
+      "left": 1960,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -293.65,
+      "left": -211.2,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr5",
+      "top": -325.64,
+      "left": -230.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -96,
+      "left": -144,
+      "attrs": {
+        "text": "2. Change input values"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text2",
+      "top": -288,
+      "left": 38.4,
+      "attrs": {
+        "text": "3. Tap to advance clock (or slide switch = auto 2 Hz)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": -432,
+      "left": -230.4,
+      "attrs": {
+        "text": "1. Simulate with the green ▶ button"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text5",
+      "top": -268.8,
+      "left": 1974.4,
+      "attrs": {
+        "text": "4. Watch the display"
+      }
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "notr",
+      "top": -430,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "pc0",
+      "top": 300,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "pcand",
+      "top": 400,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "pcx1",
+      "top": 350,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "pcx2",
+      "top": 450,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "pc1",
+      "top": 400,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "pc2",
+      "top": 500,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "r0",
+      "top": 300,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xnor-2",
+      "id": "r1",
+      "top": 350,
+      "left": 640,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "r2",
+      "top": 400,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "r3",
+      "top": 450,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "r4",
+      "top": 500,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mD0",
+      "top": -250,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mD1",
+      "top": -195,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mD2",
+      "top": -140,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mD3",
+      "top": -85,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mO0",
+      "top": -30,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mO1",
+      "top": 25,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "bx0",
+      "top": -330,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x10",
+      "top": -330,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a10",
+      "top": -285,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x20",
+      "top": -330,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a20",
+      "top": -285,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o0",
+      "top": -285,
+      "left": 850,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "al0",
+      "top": -255,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ml0",
+      "top": -330,
+      "left": 970,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ms0",
+      "top": -330,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "ff0",
+      "top": -330,
+      "left": 1220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "bx1",
+      "top": -210,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x11",
+      "top": -210,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a11",
+      "top": -165,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x21",
+      "top": -210,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a21",
+      "top": -165,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o1",
+      "top": -165,
+      "left": 850,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "al1",
+      "top": -135,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ml1",
+      "top": -210,
+      "left": 970,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ms1",
+      "top": -210,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "ff1",
+      "top": -210,
+      "left": 1220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "bx2",
+      "top": -90,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x12",
+      "top": -90,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a12",
+      "top": -45,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x22",
+      "top": -90,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a22",
+      "top": -45,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o2",
+      "top": -45,
+      "left": 850,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "al2",
+      "top": -15,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ml2",
+      "top": -90,
+      "left": 970,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ms2",
+      "top": -90,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "ff2",
+      "top": -90,
+      "left": 1220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "bx3",
+      "top": 30,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x13",
+      "top": 30,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a13",
+      "top": 75,
+      "left": 630,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x23",
+      "top": 30,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "a23",
+      "top": 75,
+      "left": 740,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o3",
+      "top": 75,
+      "left": 850,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "al3",
+      "top": 105,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ml3",
+      "top": 30,
+      "left": 970,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "ms3",
+      "top": 30,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "ff3",
+      "top": 30,
+      "left": 1220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "ac",
+      "top": 150,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dr",
+      "id": "ffc",
+      "top": 150,
+      "left": 1220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "dpm",
+      "top": 210,
+      "left": 1090,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "f0",
+      "top": -330,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "f1",
+      "top": -285,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xnor-2",
+      "id": "f2",
+      "top": -240,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "f3",
+      "top": -195,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s0a",
+      "top": -330,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s0b",
+      "top": -295,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s0",
+      "top": -315,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "f4",
+      "top": -150,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s1a",
+      "top": -250,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s1b",
+      "top": -215,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s1",
+      "top": -235,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s2a",
+      "top": -170,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s2b",
+      "top": -135,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s2",
+      "top": -155,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "f5",
+      "top": -105,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s3a",
+      "top": -90,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s3b",
+      "top": -55,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s3",
+      "top": -75,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "f6",
+      "top": -60,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s4a",
+      "top": -10,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s4b",
+      "top": 25,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s4",
+      "top": 5,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s5a",
+      "top": 70,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s5b",
+      "top": 105,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s5",
+      "top": 85,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s6a",
+      "top": 150,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s6b",
+      "top": 185,
+      "left": 1540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "s6",
+      "top": 165,
+      "left": 1660,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "lf0",
+      "top": 300,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs0",
+      "top": -315,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "lf1",
+      "top": 350,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs1",
+      "top": -235,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs2",
+      "top": -155,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs3",
+      "top": -75,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs4",
+      "top": 5,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs5",
+      "top": 85,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "lf2",
+      "top": 400,
+      "left": 1400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "fs6",
+      "top": 165,
+      "left": 1800,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -520,
+      "left": 230,
+      "attrs": {
+        "text": "TINY 4-BIT COMPUTER (tAPEOUt edition) —  program counter → ROM → CPU (adder/subtractor, AND, register) → hex display decoder"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "help1",
+      "top": 40,
+      "left": -260,
+      "attrs": {
+        "text": "HOW TO USE\nSwitch 8 ON  = RUN the built-in program\n   (press RESET, then Step / slide switch to auto)\n   The display spells  t A P E O U t  - every letter computed with ADD/SUB/LOAD/AND!\nSwitch 8 OFF = MANUAL: you are the program\n   Switches 1-4 = number D (1,2,4,8)\n   5 off,6 off = LOAD   A = D\n   5 on, 6 off = AND    A = A & D\n   5 off,6 on  = ADD    A = A + D\n   5 on, 6 on  = SUB    A = A - D\n   Press Step to execute\nDecimal point = carry flag (manual mode)\nSwitch 8 also swaps the display font: letters (RUN) / hex (MANUAL)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_pc",
+      "top": 260,
+      "left": 230,
+      "attrs": {
+        "text": "PROGRAM COUNTER + ROM (8-instruction program: tAPEOUt)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_sel",
+      "top": -300,
+      "left": 230,
+      "attrs": {
+        "text": "RUN/MANUAL select"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_alu",
+      "top": -390,
+      "left": 520,
+      "attrs": {
+        "text": "ALU: adder/subtractor + AND"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_reg",
+      "top": -390,
+      "left": 1220,
+      "attrs": {
+        "text": "REGISTER A"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_dec",
+      "top": -390,
+      "left": 1400,
+      "attrs": {
+        "text": "HEX → 7-SEGMENT DECODER"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_font",
+      "top": 260,
+      "left": 1400,
+      "attrs": {
+        "text": "LETTER FONT (t A P E O U)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_fs",
+      "top": -390,
+      "left": 1800,
+      "attrs": {
+        "text": "FONT SELECT"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pwr1:VCC",
+      "sw1:1a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:2a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:3a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:4a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:5a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:6a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:7a",
+      "red",
+      []
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:8a",
+      "red",
+      []
+    ],
+    [
+      "ttout:EXTOUT0",
+      "sevseg1:A",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT1",
+      "sevseg1:B",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT2",
+      "sevseg1:C",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT3",
+      "sevseg1:D",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT4",
+      "sevseg1:E",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT5",
+      "sevseg1:F",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT6",
+      "sevseg1:G",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT7",
+      "sevseg1:DP",
+      "green",
+      []
+    ],
+    [
+      "pwr2:GND",
+      "sevseg1:COM.1",
+      "black",
+      []
+    ],
+    [
+      "sw2:1",
+      "clock1:CLK",
+      "green",
+      []
+    ],
+    [
+      "sw2:2",
+      "ttin:EXTCLK",
+      "green",
+      []
+    ],
+    [
+      "sw1:1b",
+      "ttin:EXTIN0",
+      "green",
+      []
+    ],
+    [
+      "sw1:2b",
+      "ttin:EXTIN1",
+      "green",
+      []
+    ],
+    [
+      "sw1:3b",
+      "ttin:EXTIN2",
+      "green",
+      []
+    ],
+    [
+      "sw1:4b",
+      "ttin:EXTIN3",
+      "green",
+      []
+    ],
+    [
+      "sw1:5b",
+      "ttin:EXTIN4",
+      "green",
+      []
+    ],
+    [
+      "sw1:6b",
+      "ttin:EXTIN5",
+      "green",
+      []
+    ],
+    [
+      "sw1:7b",
+      "ttin:EXTIN6",
+      "green",
+      []
+    ],
+    [
+      "sw1:8b",
+      "ttin:EXTIN7",
+      "green",
+      []
+    ],
+    [
+      "btn1:1.l",
+      "sw2:3",
+      "green",
+      []
+    ],
+    [
+      "pwr3:VCC",
+      "btn1:2.r",
+      "red",
+      []
+    ],
+    [
+      "btn2:2.l",
+      "gnd1:GND",
+      "black",
+      []
+    ],
+    [
+      "ttin:EXTRST_N",
+      "btn2:1.r",
+      "green",
+      []
+    ],
+    [
+      "btn2:1.l",
+      "r2:2",
+      "green",
+      []
+    ],
+    [
+      "pwr5:VCC",
+      "r2:1",
+      "red",
+      []
+    ],
+    [
+      "ttin:RST_N",
+      "notr:IN",
+      "green",
+      []
+    ],
+    [
+      "pc0:NOTQ",
+      "pc0:D",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "pc0:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "pc0:R",
+      "red",
+      []
+    ],
+    [
+      "pc1:Q",
+      "pcand:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:Q",
+      "pcand:B",
+      "cyan",
+      []
+    ],
+    [
+      "pc1:Q",
+      "pcx1:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:Q",
+      "pcx1:B",
+      "cyan",
+      []
+    ],
+    [
+      "pc2:Q",
+      "pcx2:A",
+      "cyan",
+      []
+    ],
+    [
+      "pcand:OUT",
+      "pcx2:B",
+      "green",
+      []
+    ],
+    [
+      "pcx1:OUT",
+      "pc1:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "pc1:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "pc1:R",
+      "red",
+      []
+    ],
+    [
+      "pcx2:OUT",
+      "pc2:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "pc2:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "pc2:R",
+      "red",
+      []
+    ],
+    [
+      "pc1:Q",
+      "r0:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:NOTQ",
+      "r0:B",
+      "cyan",
+      []
+    ],
+    [
+      "pc2:Q",
+      "r0:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:Q",
+      "r1:A",
+      "cyan",
+      []
+    ],
+    [
+      "r0:OUT",
+      "r1:B",
+      "green",
+      []
+    ],
+    [
+      "pc0:Q",
+      "r2:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc2:NOTQ",
+      "r2:B",
+      "cyan",
+      []
+    ],
+    [
+      "pc1:Q",
+      "r2:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:Q",
+      "r3:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc2:NOTQ",
+      "r3:B",
+      "cyan",
+      []
+    ],
+    [
+      "pc0:Q",
+      "r4:A",
+      "cyan",
+      []
+    ],
+    [
+      "pc1:Q",
+      "r4:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN0",
+      "mD0:A",
+      "green",
+      []
+    ],
+    [
+      "r1:OUT",
+      "mD0:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mD0:SEL",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN1",
+      "mD1:A",
+      "green",
+      []
+    ],
+    [
+      "r2:OUT",
+      "mD1:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mD1:SEL",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN2",
+      "mD2:A",
+      "green",
+      []
+    ],
+    [
+      "pc2:NOTQ",
+      "mD2:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mD2:SEL",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN3",
+      "mD3:A",
+      "green",
+      []
+    ],
+    [
+      "r3:OUT",
+      "mD3:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mD3:SEL",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN4",
+      "mO0:A",
+      "green",
+      []
+    ],
+    [
+      "pc2:Q",
+      "mO0:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mO0:SEL",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN5",
+      "mO1:A",
+      "green",
+      []
+    ],
+    [
+      "r4:OUT",
+      "mO1:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "mO1:SEL",
+      "green",
+      []
+    ],
+    [
+      "mD0:OUT",
+      "bx0:A",
+      "orange",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "bx0:B",
+      "orange",
+      []
+    ],
+    [
+      "ff0:Q",
+      "x10:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx0:OUT",
+      "x10:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "a10:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx0:OUT",
+      "a10:B",
+      "green",
+      []
+    ],
+    [
+      "x10:OUT",
+      "x20:A",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "x20:B",
+      "orange",
+      []
+    ],
+    [
+      "x10:OUT",
+      "a20:A",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "a20:B",
+      "orange",
+      []
+    ],
+    [
+      "a10:OUT",
+      "o0:A",
+      "green",
+      []
+    ],
+    [
+      "a20:OUT",
+      "o0:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "al0:A",
+      "cyan",
+      []
+    ],
+    [
+      "mD0:OUT",
+      "al0:B",
+      "orange",
+      []
+    ],
+    [
+      "mD0:OUT",
+      "ml0:A",
+      "orange",
+      []
+    ],
+    [
+      "al0:OUT",
+      "ml0:B",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "ml0:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ml0:OUT",
+      "ms0:A",
+      "green",
+      []
+    ],
+    [
+      "x20:OUT",
+      "ms0:B",
+      "green",
+      []
+    ],
+    [
+      "mO1:OUT",
+      "ms0:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ms0:OUT",
+      "ff0:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff0:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "ff0:R",
+      "red",
+      []
+    ],
+    [
+      "mD1:OUT",
+      "bx1:A",
+      "orange",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "bx1:B",
+      "orange",
+      []
+    ],
+    [
+      "ff1:Q",
+      "x11:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx1:OUT",
+      "x11:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "a11:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx1:OUT",
+      "a11:B",
+      "green",
+      []
+    ],
+    [
+      "x11:OUT",
+      "x21:A",
+      "green",
+      []
+    ],
+    [
+      "o0:OUT",
+      "x21:B",
+      "green",
+      []
+    ],
+    [
+      "x11:OUT",
+      "a21:A",
+      "green",
+      []
+    ],
+    [
+      "o0:OUT",
+      "a21:B",
+      "green",
+      []
+    ],
+    [
+      "a11:OUT",
+      "o1:A",
+      "green",
+      []
+    ],
+    [
+      "a21:OUT",
+      "o1:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "al1:A",
+      "cyan",
+      []
+    ],
+    [
+      "mD1:OUT",
+      "al1:B",
+      "orange",
+      []
+    ],
+    [
+      "mD1:OUT",
+      "ml1:A",
+      "orange",
+      []
+    ],
+    [
+      "al1:OUT",
+      "ml1:B",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "ml1:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ml1:OUT",
+      "ms1:A",
+      "green",
+      []
+    ],
+    [
+      "x21:OUT",
+      "ms1:B",
+      "green",
+      []
+    ],
+    [
+      "mO1:OUT",
+      "ms1:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ms1:OUT",
+      "ff1:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff1:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "ff1:R",
+      "red",
+      []
+    ],
+    [
+      "mD2:OUT",
+      "bx2:A",
+      "orange",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "bx2:B",
+      "orange",
+      []
+    ],
+    [
+      "ff2:Q",
+      "x12:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx2:OUT",
+      "x12:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "a12:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx2:OUT",
+      "a12:B",
+      "green",
+      []
+    ],
+    [
+      "x12:OUT",
+      "x22:A",
+      "green",
+      []
+    ],
+    [
+      "o1:OUT",
+      "x22:B",
+      "green",
+      []
+    ],
+    [
+      "x12:OUT",
+      "a22:A",
+      "green",
+      []
+    ],
+    [
+      "o1:OUT",
+      "a22:B",
+      "green",
+      []
+    ],
+    [
+      "a12:OUT",
+      "o2:A",
+      "green",
+      []
+    ],
+    [
+      "a22:OUT",
+      "o2:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "al2:A",
+      "cyan",
+      []
+    ],
+    [
+      "mD2:OUT",
+      "al2:B",
+      "orange",
+      []
+    ],
+    [
+      "mD2:OUT",
+      "ml2:A",
+      "orange",
+      []
+    ],
+    [
+      "al2:OUT",
+      "ml2:B",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "ml2:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ml2:OUT",
+      "ms2:A",
+      "green",
+      []
+    ],
+    [
+      "x22:OUT",
+      "ms2:B",
+      "green",
+      []
+    ],
+    [
+      "mO1:OUT",
+      "ms2:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ms2:OUT",
+      "ff2:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff2:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "ff2:R",
+      "red",
+      []
+    ],
+    [
+      "mD3:OUT",
+      "bx3:A",
+      "orange",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "bx3:B",
+      "orange",
+      []
+    ],
+    [
+      "ff3:Q",
+      "x13:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx3:OUT",
+      "x13:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "a13:A",
+      "cyan",
+      []
+    ],
+    [
+      "bx3:OUT",
+      "a13:B",
+      "green",
+      []
+    ],
+    [
+      "x13:OUT",
+      "x23:A",
+      "green",
+      []
+    ],
+    [
+      "o2:OUT",
+      "x23:B",
+      "green",
+      []
+    ],
+    [
+      "x13:OUT",
+      "a23:A",
+      "green",
+      []
+    ],
+    [
+      "o2:OUT",
+      "a23:B",
+      "green",
+      []
+    ],
+    [
+      "a13:OUT",
+      "o3:A",
+      "green",
+      []
+    ],
+    [
+      "a23:OUT",
+      "o3:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "al3:A",
+      "cyan",
+      []
+    ],
+    [
+      "mD3:OUT",
+      "al3:B",
+      "orange",
+      []
+    ],
+    [
+      "mD3:OUT",
+      "ml3:A",
+      "orange",
+      []
+    ],
+    [
+      "al3:OUT",
+      "ml3:B",
+      "green",
+      []
+    ],
+    [
+      "mO0:OUT",
+      "ml3:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ml3:OUT",
+      "ms3:A",
+      "green",
+      []
+    ],
+    [
+      "x23:OUT",
+      "ms3:B",
+      "green",
+      []
+    ],
+    [
+      "mO1:OUT",
+      "ms3:SEL",
+      "orange",
+      []
+    ],
+    [
+      "ms3:OUT",
+      "ff3:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff3:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "ff3:R",
+      "red",
+      []
+    ],
+    [
+      "o3:OUT",
+      "ac:A",
+      "green",
+      []
+    ],
+    [
+      "mO1:OUT",
+      "ac:B",
+      "orange",
+      []
+    ],
+    [
+      "ac:OUT",
+      "ffc:D",
+      "green",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ffc:CLK",
+      "blue",
+      []
+    ],
+    [
+      "notr:OUT",
+      "ffc:R",
+      "red",
+      []
+    ],
+    [
+      "ffc:NOTQ",
+      "dpm:A",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "dpm:B",
+      "green",
+      []
+    ],
+    [
+      "dpm:OUT",
+      "ttout:OUT7",
+      "violet",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "f0:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "f0:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f1:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "f1:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f2:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f2:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f3:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:NOTQ",
+      "f3:B",
+      "cyan",
+      []
+    ],
+    [
+      "f0:OUT",
+      "s0a:A",
+      "green",
+      []
+    ],
+    [
+      "f1:OUT",
+      "s0a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s0a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f2:OUT",
+      "s0b:A",
+      "green",
+      []
+    ],
+    [
+      "f3:OUT",
+      "s0b:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s0b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s0a:OUT",
+      "s0:A",
+      "green",
+      []
+    ],
+    [
+      "s0b:OUT",
+      "s0:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s0:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "f4:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:NOTQ",
+      "f4:B",
+      "cyan",
+      []
+    ],
+    [
+      "f4:OUT",
+      "s1a:A",
+      "green",
+      []
+    ],
+    [
+      "f0:OUT",
+      "s1a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s1a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "s1b:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:NOTQ",
+      "s1b:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s1b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s1a:OUT",
+      "s1:A",
+      "green",
+      []
+    ],
+    [
+      "s1b:OUT",
+      "s1:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s1:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f4:OUT",
+      "s2a:A",
+      "green",
+      []
+    ],
+    [
+      "f2:OUT",
+      "s2a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s2a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f1:OUT",
+      "s2b:A",
+      "green",
+      []
+    ],
+    [
+      "f4:OUT",
+      "s2b:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s2b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s2a:OUT",
+      "s2:A",
+      "green",
+      []
+    ],
+    [
+      "s2b:OUT",
+      "s2:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s2:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f5:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "f5:B",
+      "cyan",
+      []
+    ],
+    [
+      "f0:OUT",
+      "s3a:A",
+      "green",
+      []
+    ],
+    [
+      "f5:OUT",
+      "s3a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s3a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f3:OUT",
+      "s3b:A",
+      "green",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "s3b:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s3b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s3a:OUT",
+      "s3:A",
+      "green",
+      []
+    ],
+    [
+      "s3b:OUT",
+      "s3:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s3:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "f6:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "f6:B",
+      "cyan",
+      []
+    ],
+    [
+      "f0:OUT",
+      "s4a:A",
+      "green",
+      []
+    ],
+    [
+      "f6:OUT",
+      "s4a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s4a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f2:OUT",
+      "s4b:A",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "s4b:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s4b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s4a:OUT",
+      "s4:A",
+      "green",
+      []
+    ],
+    [
+      "s4b:OUT",
+      "s4:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s4:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f2:OUT",
+      "s5a:A",
+      "green",
+      []
+    ],
+    [
+      "f1:OUT",
+      "s5a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s5a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f5:OUT",
+      "s5b:A",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "s5b:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s5b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s5a:OUT",
+      "s5:A",
+      "green",
+      []
+    ],
+    [
+      "s5b:OUT",
+      "s5:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s5:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f1:OUT",
+      "s6a:A",
+      "green",
+      []
+    ],
+    [
+      "f5:OUT",
+      "s6a:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s6a:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "f2:OUT",
+      "s6b:A",
+      "green",
+      []
+    ],
+    [
+      "f0:OUT",
+      "s6b:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "s6b:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s6a:OUT",
+      "s6:A",
+      "green",
+      []
+    ],
+    [
+      "s6b:OUT",
+      "s6:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "s6:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "ff0:Q",
+      "lf0:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff1:Q",
+      "lf0:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "lf0:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s0:OUT",
+      "fs0:A",
+      "green",
+      []
+    ],
+    [
+      "lf0:OUT",
+      "fs0:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs0:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs0:OUT",
+      "ttout:OUT0",
+      "violet",
+      []
+    ],
+    [
+      "ff0:Q",
+      "lf1:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "lf1:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:Q",
+      "lf1:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s1:OUT",
+      "fs1:A",
+      "green",
+      []
+    ],
+    [
+      "lf1:OUT",
+      "fs1:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs1:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs1:OUT",
+      "ttout:OUT1",
+      "violet",
+      []
+    ],
+    [
+      "s2:OUT",
+      "fs2:A",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "fs2:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs2:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs2:OUT",
+      "ttout:OUT2",
+      "violet",
+      []
+    ],
+    [
+      "s3:OUT",
+      "fs3:A",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "fs3:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs3:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs3:OUT",
+      "ttout:OUT3",
+      "violet",
+      []
+    ],
+    [
+      "s4:OUT",
+      "fs4:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "fs4:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs4:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs4:OUT",
+      "ttout:OUT4",
+      "violet",
+      []
+    ],
+    [
+      "s5:OUT",
+      "fs5:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "fs5:B",
+      "cyan",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs5:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs5:OUT",
+      "ttout:OUT5",
+      "violet",
+      []
+    ],
+    [
+      "ff0:Q",
+      "lf2:A",
+      "cyan",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "lf2:B",
+      "cyan",
+      []
+    ],
+    [
+      "ff3:Q",
+      "lf2:SEL",
+      "cyan",
+      []
+    ],
+    [
+      "s6:OUT",
+      "fs6:A",
+      "green",
+      []
+    ],
+    [
+      "lf2:OUT",
+      "fs6:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "fs6:SEL",
+      "green",
+      []
+    ],
+    [
+      "fs6:OUT",
+      "ttout:OUT6",
+      "violet",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
