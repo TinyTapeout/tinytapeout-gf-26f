@@ -1,0 +1,52 @@
+155. Printing statistics.
+
+=== tt_um_jianqianggu_avs_sink ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1358        - wires
+     1393        - wire bits
+      218        - public wires
+      253        - public wire bits
+        8        - ports
+       43        - port bits
+     1374 3.24E+04 cells
+       32  561.971   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       22  482.944   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        8  193.178   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       29  636.608   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      111 1.95E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        3   72.442   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       43  849.542   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        7   92.198   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      135 1.19E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      215 1.37E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        8  263.424   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      168 1.84E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       74 1.14E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       28   553.19   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      151 1.99E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       45  790.272   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       16  351.232   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       25    548.8   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      127 2.23E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       22  531.238   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       17  298.547   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tieh
+        6   52.685   gf180mcu_fd_sc_mcu7t5v0__tiel
+        5  142.688   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       36  948.326   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        3  151.469   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_jianqianggu_avs_sink': 32429.689600
+     of which used for sequential elements: 13687.072000 (42.21%)
+
