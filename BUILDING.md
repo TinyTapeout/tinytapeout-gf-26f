@@ -46,6 +46,18 @@ Run the following commands to generate the configuration for building Tiny Tapeo
 python tt/configure.py --update-shuttle
 ```
 
+## Micro tile containers
+
+Harden the container and the filler, assemble one container per group of micro tiles, and check their LVS:
+
+```bash
+for config in tt/microtile/build/*/*/src/config_merged.json; do
+  nix-shell ${TT_SHELL} --run "python -m librelane --manual-pdk --pdk-root ${PDK_ROOT} --pdk ${PDK} $config"
+done
+python tt/configure.py --assemble-micro-containers
+nix-shell ${TT_SHELL} --run "python tt/configure.py --check-micro-containers"
+```
+
 ## Harden
 
 ```bash

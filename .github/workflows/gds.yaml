@@ -67,6 +67,38 @@ jobs:
           pip install ciel==2.5.0
           ciel enable --pdk gf180mcu $PDK_VERSION -l default -l gf180mcu_ocd_io
 
+      - name: Harden micro tile container and filler
+        run: |
+          start=$(date +%s)
+          for config in tt/microtile/build/*/*/src/config_merged.json; do
+            [ -e "$config" ] || continue  # no micro tiles on the shuttle
+            pdk=$(basename $(dirname $(dirname $(dirname $config))))
+            nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python -m librelane --manual-pdk --pdk-root $PDK_ROOT --pdk $pdk --hide-progress-bar $config"
+          done
+          echo "micro tile container and filler harden: $(( $(date +%s) - start )) s" | tee -a $GITHUB_STEP_SUMMARY
+
+      # Each container is the generic one with the placeholders swapped for its micro tiles
+      - name: Assemble micro tile containers
+        run: python ./tt/configure.py --assemble-micro-containers
+
+      - name: LVS check for the micro tile containers
+        run: |
+          export MAGIC=$(nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "command -v magic" | tail -n 1)
+          export NETGEN=$(nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "command -v netgen" | tail -n 1)
+          python ./tt/configure.py --check-micro-containers
+
+      - name: upload micro tile container build
+        if: success() || failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: microtile_build
+          path: |
+            tt/microtile/build/*/views
+            tt/microtile/build/*/*/src/config_merged.json
+            tt/microtile/build/*/*/src/runs/*/resolved.json
+            tt/microtile/build/*/*/src/runs/*/flow.log
+            tt/microtile/build/*/*/src/runs/*/final/metrics.*
+
       # Use LibreLane (from the tt-multiplexer Nix shell) to build the macros and the final GDS
       - name: Harden Chip ROM
         run: nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python -m librelane --manual-pdk tt/rom/config.json"
