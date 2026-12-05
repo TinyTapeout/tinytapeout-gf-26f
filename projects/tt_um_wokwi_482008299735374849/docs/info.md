@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Converting binary numbers (00000-11001) to the Siekoo alphabet (A-Z).
 
 ## How to test
 
-Explain how to use your project
+Select a number from 0-25, convert it to binary.
+Use the input pins to input the number, and view the alphabet on the display.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+7-segment display (1 digit)
