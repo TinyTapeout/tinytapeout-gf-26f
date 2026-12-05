@@ -1,0 +1,67 @@
+96. Printing statistics.
+
+=== not_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        2        - wires
+        2        - wire bits
+        2        - public wires
+        2        - public wire bits
+        2        - ports
+        2        - port bits
+        1    8.781 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+   Chip area for module '\not_cell': 8.780800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_wokwi_482548704922190849 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        5        - wires
+       19        - wire bits
+        5        - public wires
+       19        - public wire bits
+        4        - ports
+       18        - port bits
+        8   105.37 cells
+        8   105.37   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        1        - submodules
+        1        -   not_cell
+
+   Chip area for module '\tt_um_wokwi_482548704922190849': 105.369600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+        9   114.15 tt_um_wokwi_482548704922190849
+        1    8.781 not_cell
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+        7        - wires
+       21        - wire bits
+        7        - public wires
+       21        - public wire bits
+        6        - ports
+       20        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+        9   114.15 cells
+        8   105.37   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        1    8.781 submodules
+        1    8.781   not_cell
+
+   Chip area for top module '\tt_um_wokwi_482548704922190849': 114.150400
+     of which used for sequential elements: 0.000000 (0.00%)
+
