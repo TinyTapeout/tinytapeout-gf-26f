@@ -1,0 +1,6534 @@
+{
+ "version": 1,
+ "author": "Based on the Tiny Tapeout Wokwi template by Uri Shaked",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-dip-switch-8",
+   "id": "sw1",
+   "top": -176.5,
+   "left": -94.5,
+   "rotate": 90,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-clock-generator",
+   "id": "clock1",
+   "top": -355.2,
+   "left": -115.2,
+   "attrs": {
+    "frequency": "10000"
+   }
+  },
+  {
+   "type": "wokwi-gnd",
+   "id": "pwr2",
+   "top": -76.8,
+   "left": 565.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-vcc",
+   "id": "pwr1",
+   "top": -229.64,
+   "left": -115.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-7segment",
+   "id": "sevseg1",
+   "top": -183.24,
+   "left": 552.28,
+   "attrs": {
+    "common": "cathode"
+   }
+  },
+  {
+   "type": "wokwi-slide-switch",
+   "id": "sw2",
+   "top": -370,
+   "left": -35.3,
+   "attrs": {
+    "value": "",
+    "bounce": "0"
+   }
+  },
+  {
+   "type": "wokwi-pushbutton",
+   "id": "btn1",
+   "top": -349,
+   "left": 19.2,
+   "attrs": {
+    "color": "grey",
+    "label": "Step",
+    "bounce": "0",
+    "key": "s"
+   }
+  },
+  {
+   "type": "wokwi-vcc",
+   "id": "pwr3",
+   "top": -373.64,
+   "left": 105.6,
+   "attrs": {}
+  },
+  {
+   "type": "board-tt-block-input",
+   "id": "ttin",
+   "top": -228.13,
+   "left": 4.8,
+   "attrs": {
+    "verilogRole": "input"
+   }
+  },
+  {
+   "type": "wokwi-pushbutton",
+   "id": "btn2",
+   "top": -301,
+   "left": -134.4,
+   "attrs": {
+    "color": "grey",
+    "label": "RESET",
+    "bounce": "0",
+    "key": "r"
+   }
+  },
+  {
+   "type": "wokwi-gnd",
+   "id": "gnd1",
+   "top": -259.2,
+   "left": -163.8,
+   "attrs": {}
+  },
+  {
+   "type": "board-tt-block-output",
+   "id": "ttout",
+   "top": -208.93,
+   "left": 360,
+   "attrs": {
+    "verilogRole": "output"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r2",
+   "top": -293.65,
+   "left": -211.2,
+   "attrs": {
+    "value": "1000"
+   }
+  },
+  {
+   "type": "wokwi-vcc",
+   "id": "pwr5",
+   "top": -325.64,
+   "left": -230.4,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_title",
+   "left": -249.6,
+   "top": -547.2,
+   "attrs": {
+    "text": "Barker-13  |  Pulse-compression loopback"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_start",
+   "left": -249.6,
+   "top": -508.8,
+   "attrs": {
+    "text": "Delay 5: start, turn on DIP 1 + 3 only, then hold and release RESET (R)."
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_clock",
+   "left": -249.6,
+   "top": -451.2,
+   "attrs": {
+    "text": "Clock: left 10 kHz / right manual Step (S)"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_dip",
+   "left": -249.6,
+   "top": -9.6,
+   "attrs": {
+    "text": "DIP 1-4 delay (0-12 internal, 15 = external echo on UIO5)  /  5-6 noise  /  7 strict  /  8 test flip"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_display",
+   "left": 336,
+   "top": -297.6,
+   "attrs": {
+    "text": "Measured delay / decimal point = valid"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_bus",
+   "left": -249.6,
+   "top": 38.4,
+   "attrs": {
+    "text": "Global clock, reset and inter-section wires are hidden to keep each gate group readable."
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_diag",
+   "left": 739.2,
+   "top": -451.2,
+   "attrs": {
+    "text": "Monitor pins and logic analyzer"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_pins",
+   "left": 739.2,
+   "top": -412.8,
+   "attrs": {
+    "text": "UIO0-3 score  /  4 TX out  /  5 RX in (external echo)  /  6 BIN0  /  7 HIT"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio0",
+   "top": -336.0,
+   "left": 748.8,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "0"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio1",
+   "top": -278.4,
+   "left": 748.8,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "1"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio2",
+   "top": -220.8,
+   "left": 748.8,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "2"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio3",
+   "top": -163.2,
+   "left": 748.8,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "3"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio4",
+   "top": -336.0,
+   "left": 921.5999999999999,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "4"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio5",
+   "top": -278.4,
+   "left": 921.5999999999999,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "5"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio6",
+   "top": -220.8,
+   "left": 921.5999999999999,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "6"
+   }
+  },
+  {
+   "type": "board-tt-block-bidirectional-io",
+   "id": "ttio7",
+   "top": -163.2,
+   "left": 921.5999999999999,
+   "attrs": {
+    "verilogRole": "bidirectional",
+    "verilogBit": "7"
+   }
+  },
+  {
+   "type": "wokwi-vcc",
+   "id": "rail1",
+   "left": 1171.2,
+   "top": -96,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gnd",
+   "id": "rail0",
+   "left": 1248,
+   "top": -96,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-logic-analyzer",
+   "id": "trace",
+   "left": 1190.4,
+   "top": -355.2,
+   "attrs": {
+    "channelNames": "CLK,SCORE0,SCORE1,SCORE2,SCORE3,BIN0,HIT,RX",
+    "filename": "barker13",
+    "bufferSize": "300000"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_phase",
+   "left": -249.6,
+   "top": 144,
+   "attrs": {
+    "text": "Barker phase and code generator"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_phase",
+   "left": -249.6,
+   "top": 172.8,
+   "attrs": {
+    "text": "CLK, RST_N  ->  phase[3:0], TX, wrap, ready"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "reset_sample",
+   "left": -249.6,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "run_q",
+   "left": -142.08,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "phase_0",
+   "left": -249.6,
+   "top": 316.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "phase_1",
+   "left": -249.6,
+   "top": 364.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "phase_2",
+   "left": -249.6,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "phase_3",
+   "left": -249.6,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_wrap",
+   "left": -96.0,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "below_last",
+   "left": -19.2,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_advance",
+   "left": 57.6,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "count_carry_2",
+   "left": -96.0,
+   "top": 364.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "count_carry_3",
+   "left": -19.2,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "phase_inc_1",
+   "left": 57.6,
+   "top": 364.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "phase_inc_2",
+   "left": 57.6,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "phase_inc_3",
+   "left": 57.6,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_next_0",
+   "left": 149.76,
+   "top": 316.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_next_1",
+   "left": 149.76,
+   "top": 364.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_next_2",
+   "left": 149.76,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_next_3",
+   "left": 149.76,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-nor-2",
+   "id": "low_two_zero",
+   "left": 249.6,
+   "top": 364.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-nor-2",
+   "id": "high_two_zero",
+   "left": 249.6,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "phase_zero",
+   "left": 341.76,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xnor-2",
+   "id": "chips_4_to_7",
+   "left": 249.6,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "chips_0_to_7",
+   "left": 364.8,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "chips_8_to_15",
+   "left": 364.8,
+   "top": 508.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "barker_tx",
+   "left": 472.32,
+   "top": 484.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "first_wrap_seen",
+   "left": 249.6,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "history_ready",
+   "left": 518.4,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "wrap_seen_hold",
+   "left": 334.08,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "wrap_seen_next",
+   "left": 418.56,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "second_wrap",
+   "left": 334.08,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "ready_hold",
+   "left": 418.56,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "ready_next",
+   "left": 518.4,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_delay",
+   "left": 720,
+   "top": 144,
+   "attrs": {
+    "text": "Programmable echo delay + external echo select"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_delay",
+   "left": 720,
+   "top": 172.8,
+   "attrs": {
+    "text": "TX and DIP 1-4  ->  selected echo, sampled TX"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_1",
+   "left": 720.0,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_1",
+   "left": 720.0,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_2",
+   "left": 796.8,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_2",
+   "left": 796.8,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_3",
+   "left": 873.6,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_3",
+   "left": 873.6,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_4",
+   "left": 950.4,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_4",
+   "left": 950.4,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_5",
+   "left": 1027.2,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_5",
+   "left": 1027.2,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_6",
+   "left": 1104.0,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_6",
+   "left": 1104.0,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_7",
+   "left": 1180.8,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_7",
+   "left": 1180.8,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_8",
+   "left": 1257.6,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_8",
+   "left": 1257.6,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_9",
+   "left": 1334.4,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_9",
+   "left": 1334.4,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_10",
+   "left": 1411.2,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_10",
+   "left": 1411.2,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_11",
+   "left": 1488.0,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_11",
+   "left": 1488.0,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "tx_delay_12",
+   "left": 1564.8,
+   "top": 268.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "tx_clear_12",
+   "left": 1564.8,
+   "top": 220.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_0",
+   "left": 720.0,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_1",
+   "left": 779.9,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_2",
+   "left": 839.81,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_3",
+   "left": 899.71,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_4",
+   "left": 959.62,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_5",
+   "left": 1019.52,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l0_6",
+   "left": 1079.42,
+   "top": 336.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l1_0",
+   "left": 720.0,
+   "top": 381.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l1_1",
+   "left": 839.81,
+   "top": 381.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l1_2",
+   "left": 959.62,
+   "top": 381.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l1_3",
+   "left": 1079.42,
+   "top": 381.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l2_0",
+   "left": 720.0,
+   "top": 427.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l2_1",
+   "left": 959.62,
+   "top": 427.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "tap_l3_0",
+   "left": 720.0,
+   "top": 472.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "delay_ge_12",
+   "left": 1257.6,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "delay_low_nonzero",
+   "left": 1257.6,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-nand-2",
+   "id": "delay_valid",
+   "left": 1380.48,
+   "top": 436.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_noise",
+   "left": -249.6,
+   "top": 595.2,
+   "attrs": {
+    "text": "Noise generator and test injection"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_noise",
+   "left": -249.6,
+   "top": 624.0,
+   "attrs": {
+    "text": "7-bit LFSR  /  DIP 5-6 selects rate  /  DIP 8 injects a bit flip"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_0",
+   "left": -249.6,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_1",
+   "left": -172.8,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_2",
+   "left": -96.0,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_3",
+   "left": -19.2,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_4",
+   "left": 57.6,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_5",
+   "left": 134.4,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "lfsr_6",
+   "left": 211.2,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "lfsr_feedback",
+   "left": -249.6,
+   "top": 667.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seed_low_bit",
+   "left": -172.8,
+   "top": 667.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_1",
+   "left": -172.8,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_2",
+   "left": -96.0,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_3",
+   "left": -19.2,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_4",
+   "left": 57.6,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_5",
+   "left": 134.4,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "lfsr_next_6",
+   "left": 211.2,
+   "top": 768.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "two_ones",
+   "left": -249.6,
+   "top": 840.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "three_ones",
+   "left": -149.76,
+   "top": 840.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "four_ones",
+   "left": -49.92,
+   "top": 840.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "off_or_low",
+   "left": 57.6,
+   "top": 825.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "medium_or_high",
+   "left": 57.6,
+   "top": 878.4,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "noise_flip",
+   "left": 172.8,
+   "top": 854.4,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fault_flip",
+   "left": 288.0,
+   "top": 854.4,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "received_chip",
+   "left": 395.52,
+   "top": 854.4,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_receive",
+   "left": 720,
+   "top": 595.2,
+   "attrs": {
+    "text": "Receive history and match bits"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_receive",
+   "left": 720,
+   "top": 624.0,
+   "attrs": {
+    "text": "Newest RX at stage 1  /  the correlator reads oldest to newest"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_1",
+   "left": 720.0,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_1",
+   "left": 720.0,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_2",
+   "left": 796.8,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_2",
+   "left": 796.8,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_3",
+   "left": 873.6,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_3",
+   "left": 873.6,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_4",
+   "left": 950.4,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_4",
+   "left": 950.4,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_5",
+   "left": 1027.2,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_5",
+   "left": 1027.2,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_6",
+   "left": 1104.0,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_6",
+   "left": 1104.0,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_7",
+   "left": 1180.8,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_7",
+   "left": 1180.8,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_8",
+   "left": 1257.6,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_8",
+   "left": 1257.6,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_9",
+   "left": 1334.4,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_9",
+   "left": 1334.4,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_10",
+   "left": 1411.2,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_10",
+   "left": 1411.2,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_11",
+   "left": 1488.0,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_11",
+   "left": 1488.0,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "rx_history_12",
+   "left": 1564.8,
+   "top": 720.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "rx_clear_12",
+   "left": 1564.8,
+   "top": 672.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "match_map",
+   "left": 720,
+   "top": 816.0,
+   "attrs": {
+    "text": "m0..m11 = history stages 12..1; m12 = incoming RX."
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "match_polarity",
+   "left": 720,
+   "top": 854.4,
+   "attrs": {
+    "text": "NOTQ at stages 7, 6, 3, 1 (reference zeros); Q at every other historical stage."
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_popcount",
+   "left": -249.6,
+   "top": 940.8,
+   "attrs": {
+    "text": "13-input population count"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_popcount",
+   "left": -249.6,
+   "top": 969.6,
+   "attrs": {
+    "text": "Nine full adders and one half adder  ->  registered score[3:0]"
+   }
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_a_propagate",
+   "left": -249.6,
+   "top": 1017.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_a_generate",
+   "left": -249.6,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_a_sum",
+   "left": -157.44,
+   "top": 1017.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_a_transfer",
+   "left": -157.44,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_a_carry",
+   "left": -65.28,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_b_propagate",
+   "left": -249.6,
+   "top": 1125.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_b_generate",
+   "left": -249.6,
+   "top": 1173.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_b_sum",
+   "left": -157.44,
+   "top": 1125.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_b_transfer",
+   "left": -157.44,
+   "top": 1173.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_b_carry",
+   "left": -65.28,
+   "top": 1173.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_c_propagate",
+   "left": -249.6,
+   "top": 1233.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_c_generate",
+   "left": -249.6,
+   "top": 1281.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_c_sum",
+   "left": -157.44,
+   "top": 1233.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_c_transfer",
+   "left": -157.44,
+   "top": 1281.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_c_carry",
+   "left": -65.28,
+   "top": 1281.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_d_propagate",
+   "left": -249.6,
+   "top": 1341.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_d_generate",
+   "left": -249.6,
+   "top": 1389.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_d_sum",
+   "left": -157.44,
+   "top": 1341.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_d_transfer",
+   "left": -157.44,
+   "top": 1389.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_d_carry",
+   "left": -65.28,
+   "top": 1389.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_e_propagate",
+   "left": 42.24,
+   "top": 1075.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_e_generate",
+   "left": 42.24,
+   "top": 1123.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_e_sum",
+   "left": 134.4,
+   "top": 1075.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_e_transfer",
+   "left": 134.4,
+   "top": 1123.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_e_carry",
+   "left": 226.56,
+   "top": 1123.2,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_f_propagate",
+   "left": 334.08,
+   "top": 1152.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_f_generate",
+   "left": 334.08,
+   "top": 1200.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_f_sum",
+   "left": 426.24,
+   "top": 1152.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_f_transfer",
+   "left": 426.24,
+   "top": 1200.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_f_carry",
+   "left": 518.4,
+   "top": 1200.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_g_propagate",
+   "left": 334.08,
+   "top": 1017.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_g_generate",
+   "left": 334.08,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_g_sum",
+   "left": 426.24,
+   "top": 1017.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_g_transfer",
+   "left": 426.24,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_g_carry",
+   "left": 518.4,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_h_propagate",
+   "left": 625.92,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_h_generate",
+   "left": 625.92,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_h_sum",
+   "left": 718.08,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_h_transfer",
+   "left": 718.08,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_h_carry",
+   "left": 810.24,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "ha_j_sum",
+   "left": 917.76,
+   "top": 1113.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "ha_j_carry",
+   "left": 917.76,
+   "top": 1161.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_k_propagate",
+   "left": 1017.6,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_k_generate",
+   "left": 1017.6,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "fa_k_sum",
+   "left": 1109.76,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "fa_k_transfer",
+   "left": 1109.76,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "fa_k_carry",
+   "left": 1201.92,
+   "top": 1257.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "score_0",
+   "left": 1378.56,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "score_next_0",
+   "left": 1286.4,
+   "top": 1065.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "score_1",
+   "left": 1378.56,
+   "top": 1113.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "score_next_1",
+   "left": 1286.4,
+   "top": 1113.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "score_2",
+   "left": 1378.56,
+   "top": 1161.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "score_next_2",
+   "left": 1286.4,
+   "top": 1161.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "score_3",
+   "left": 1378.56,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "score_next_3",
+   "left": 1286.4,
+   "top": 1209.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_peak",
+   "left": -249.6,
+   "top": 1488,
+   "attrs": {
+    "text": "Frame peak detector"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_peak",
+   "left": -249.6,
+   "top": 1516.8,
+   "attrs": {
+    "text": "Compare registered score and bin; a strict greater-than preserves the earliest tie."
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_score_0",
+   "left": -249.6,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_score_1",
+   "left": -249.6,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_score_2",
+   "left": -249.6,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_score_3",
+   "left": -249.6,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_bin_0",
+   "left": -249.6,
+   "top": 1776.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_bin_1",
+   "left": -249.6,
+   "top": 1824.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_bin_2",
+   "left": -249.6,
+   "top": 1872.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "best_bin_3",
+   "left": -249.6,
+   "top": 1920.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "compare_diff_0",
+   "left": -142.08,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "compare_gt_0",
+   "left": -42.24,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "compare_diff_1",
+   "left": -142.08,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "compare_gt_1",
+   "left": -42.24,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "compare_diff_2",
+   "left": -142.08,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "compare_gt_2",
+   "left": -42.24,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-xor-2",
+   "id": "compare_diff_3",
+   "left": -142.08,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "compare_gt_3",
+   "left": -42.24,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "replace_winner",
+   "left": 57.6,
+   "top": 1689.6,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_score_0",
+   "left": 165.12,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_bin_0",
+   "left": 165.12,
+   "top": 1776.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_score_1",
+   "left": 165.12,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_bin_1",
+   "left": 165.12,
+   "top": 1824.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_score_2",
+   "left": 165.12,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_bin_2",
+   "left": 165.12,
+   "top": 1872.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_score_3",
+   "left": 165.12,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "candidate_bin_3",
+   "left": 165.12,
+   "top": 1920.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "peak_at_least_12",
+   "left": 487.68,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "threshold_13_high",
+   "left": 288.0,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "threshold_13_not1",
+   "left": 288.0,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "threshold_13_low",
+   "left": 387.84,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "peak_exact_13",
+   "left": 487.68,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "peak_passes",
+   "left": 595.2,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "detector_armed",
+   "left": 288.0,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "bin0_marker",
+   "left": 387.84,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "frame_commit",
+   "left": 387.84,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "accept_frame",
+   "left": 487.68,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "accepted_pulse",
+   "left": 595.2,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "hit_next",
+   "left": 487.68,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "display_valid",
+   "left": 595.2,
+   "top": 1920.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "hold_valid",
+   "left": 387.84,
+   "top": 1920.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "valid_next",
+   "left": 487.68,
+   "top": 1920.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "section_display",
+   "left": 720,
+   "top": 1488,
+   "attrs": {
+    "text": "Winning bin and seven-segment decoder"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "signals_display",
+   "left": 720,
+   "top": 1516.8,
+   "attrs": {
+    "text": "Latched bin 0..C, dash on miss, decimal point when accepted"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "display_bin_0",
+   "left": 819.84,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "hold_bin_0",
+   "left": 720.0,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "display_bin_1",
+   "left": 819.84,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "hold_bin_1",
+   "left": 720.0,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "display_bin_2",
+   "left": 819.84,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "hold_bin_2",
+   "left": 720.0,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "display_bin_3",
+   "left": 819.84,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "hold_bin_3",
+   "left": 720.0,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_lo_0",
+   "left": 919.68,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_lo_1",
+   "left": 919.68,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_lo_2",
+   "left": 919.68,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_lo_3",
+   "left": 919.68,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_hi_0",
+   "left": 1019.52,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_hi_1",
+   "left": 1019.52,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_hi_2",
+   "left": 1019.52,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "decode_hi_3",
+   "left": 1019.52,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_0",
+   "left": 1127.04,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_1",
+   "left": 1127.04,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_2",
+   "left": 1127.04,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_3",
+   "left": 1127.04,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_4",
+   "left": 1127.04,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_5",
+   "left": 1127.04,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_6",
+   "left": 1127.04,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_7",
+   "left": 1215.36,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_8",
+   "left": 1215.36,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_9",
+   "left": 1215.36,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_10",
+   "left": 1215.36,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_11",
+   "left": 1215.36,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "digit_12",
+   "left": 1215.36,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_a_term_0",
+   "left": 1315.2,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_a_term_1",
+   "left": 1376.64,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_a_lit",
+   "left": 1680.0,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_a",
+   "left": 1795.2,
+   "top": 1564.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_b_term_0",
+   "left": 1315.2,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_b_term_1",
+   "left": 1376.64,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_b_term_2",
+   "left": 1438.08,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_b_lit",
+   "left": 1680.0,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_b",
+   "left": 1795.2,
+   "top": 1612.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_c_term_0",
+   "left": 1315.2,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_c_lit",
+   "left": 1680.0,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_c",
+   "left": 1795.2,
+   "top": 1660.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_d_term_0",
+   "left": 1315.2,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_d_term_1",
+   "left": 1376.64,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_d_term_2",
+   "left": 1438.08,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_d_lit",
+   "left": 1680.0,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_d",
+   "left": 1795.2,
+   "top": 1708.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_e_term_0",
+   "left": 1315.2,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_e_term_1",
+   "left": 1376.64,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_e_term_2",
+   "left": 1438.08,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_e_term_3",
+   "left": 1499.52,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_e_term_4",
+   "left": 1560.96,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_e_lit",
+   "left": 1680.0,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_e",
+   "left": 1795.2,
+   "top": 1756.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_f_term_0",
+   "left": 1315.2,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_f_term_1",
+   "left": 1376.64,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_f_term_2",
+   "left": 1438.08,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_f_lit",
+   "left": 1680.0,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "segment_f",
+   "left": 1795.2,
+   "top": 1804.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_g_term_0",
+   "left": 1315.2,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_g_term_1",
+   "left": 1376.64,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "seg_g_term_2",
+   "left": 1438.08,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "seg_g_lit",
+   "left": 1680.0,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "segment_g",
+   "left": 1795.2,
+   "top": 1852.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "ext_code_low",
+   "left": 1500.0,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "ext_selected",
+   "left": 1600.0,
+   "top": 412.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "delay_or_ext_ok",
+   "left": 1600.0,
+   "top": 460.8,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "ext_clear",
+   "left": 1400.0,
+   "top": 528.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "ext_echo_sync",
+   "left": 1500.0,
+   "top": 528.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-mux-2",
+   "id": "echo_source",
+   "left": 1600.0,
+   "top": 528.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_ext",
+   "left": 739.2,
+   "top": -489.6,
+   "attrs": {
+    "text": "Sim cable: UIO4 -> UIO5 (gold wire). External mode reads 2 + round-trip ticks."
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "bench_thr",
+   "left": -249.6,
+   "top": -470.4,
+   "attrs": {
+    "text": "Peak threshold: 12 of 13 (DIP 7 on = exactly 13)"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "pwr1:VCC",
+   "sw1:8a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:7a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:6a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:5a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:4a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:1a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:2a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "pwr1:VCC",
+   "sw1:3a",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "ttout:EXTOUT0",
+   "sevseg1:A",
+   "green",
+   [
+    "h21.01",
+    "v-28.8",
+    "h96"
+   ]
+  ],
+  [
+   "ttout:EXTOUT1",
+   "sevseg1:B",
+   "green",
+   [
+    "h11.41",
+    "v-48",
+    "h122.99",
+    "v41.34"
+   ]
+  ],
+  [
+   "ttout:EXTOUT2",
+   "sevseg1:C",
+   "green",
+   [
+    "h30.61",
+    "v-38.4",
+    "h115.2",
+    "v105.6",
+    "h-28.8"
+   ]
+  ],
+  [
+   "ttout:EXTOUT3",
+   "sevseg1:D",
+   "green",
+   [
+    "h57.6",
+    "v57.6",
+    "h48"
+   ]
+  ],
+  [
+   "sevseg1:E",
+   "ttout:EXTOUT4",
+   "green",
+   [
+    "v9.6",
+    "h-48",
+    "v-38.4"
+   ]
+  ],
+  [
+   "ttout:EXTOUT5",
+   "sevseg1:F",
+   "green",
+   [
+    "h69.01",
+    "v-57.6",
+    "h28.8"
+   ]
+  ],
+  [
+   "ttout:EXTOUT6",
+   "sevseg1:G",
+   "green",
+   [
+    "h78.61",
+    "v-57.6"
+   ]
+  ],
+  [
+   "ttout:EXTOUT7",
+   "sevseg1:DP",
+   "green",
+   [
+    "v28.8",
+    "h136.21"
+   ]
+  ],
+  [
+   "pwr2:GND",
+   "sevseg1:COM.1",
+   "black",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "sw2:1",
+   "clock1:CLK",
+   "blue",
+   [
+    "h-19.2",
+    "v-57.6"
+   ]
+  ],
+  [
+   "sw1:1b",
+   "ttin:EXTIN0",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "sw1:2b",
+   "ttin:EXTIN1",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "ttin:EXTIN2",
+   "sw1:3b",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "ttin:EXTIN3",
+   "sw1:4b",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "sw1:5b",
+   "ttin:EXTIN4",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "ttin:EXTIN5",
+   "sw1:6b",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "sw1:7b",
+   "ttin:EXTIN6",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "sw1:8b",
+   "ttin:EXTIN7",
+   "green",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "sw2:2",
+   "ttin:EXTCLK",
+   "blue",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "btn1:1.l",
+   "sw2:3",
+   "blue",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pwr3:VCC",
+   "btn1:2.r",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "btn2:2.l",
+   "gnd1:GND",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "ttin:EXTRST_N",
+   "btn2:1.r",
+   "orange",
+   [
+    "h-38.4",
+    "v-96"
+   ]
+  ],
+  [
+   "btn2:1.l",
+   "r2:2",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pwr5:VCC",
+   "r2:1",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "sw2:2",
+   "trace:D0",
+   "blue",
+   []
+  ],
+  [
+   "ttio0:UIO",
+   "trace:D1",
+   "green",
+   []
+  ],
+  [
+   "ttio1:UIO",
+   "trace:D2",
+   "green",
+   []
+  ],
+  [
+   "ttio2:UIO",
+   "trace:D3",
+   "green",
+   []
+  ],
+  [
+   "ttio3:UIO",
+   "trace:D4",
+   "green",
+   []
+  ],
+  [
+   "ttio6:UIO",
+   "trace:D5",
+   "blue",
+   []
+  ],
+  [
+   "ttio7:UIO",
+   "trace:D6",
+   "blue",
+   []
+  ],
+  [
+   "ttio5:UIO",
+   "trace:D7",
+   "blue",
+   []
+  ],
+  [
+   "rail0:GND",
+   "trace:GND",
+   "black",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio0:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio1:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio2:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio3:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio4:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio6:OE",
+   "",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "ttio7:OE",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "reset_sample:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "run_q:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:RST_N",
+   "reset_sample:D",
+   "",
+   []
+  ],
+  [
+   "reset_sample:Q",
+   "run_q:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "phase_0:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "phase_1:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "phase_2:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "phase_3:CLK",
+   "",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "phase_wrap:A",
+   "green",
+   []
+  ],
+  [
+   "phase_3:Q",
+   "phase_wrap:B",
+   "green",
+   []
+  ],
+  [
+   "phase_wrap:OUT",
+   "below_last:IN",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "phase_advance:A",
+   "",
+   []
+  ],
+  [
+   "below_last:OUT",
+   "phase_advance:B",
+   "green",
+   []
+  ],
+  [
+   "phase_0:Q",
+   "count_carry_2:A",
+   "green",
+   []
+  ],
+  [
+   "phase_1:Q",
+   "count_carry_2:B",
+   "green",
+   []
+  ],
+  [
+   "count_carry_2:OUT",
+   "count_carry_3:A",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "count_carry_3:B",
+   "green",
+   []
+  ],
+  [
+   "phase_1:Q",
+   "phase_inc_1:A",
+   "green",
+   []
+  ],
+  [
+   "phase_0:Q",
+   "phase_inc_1:B",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "phase_inc_2:A",
+   "green",
+   []
+  ],
+  [
+   "count_carry_2:OUT",
+   "phase_inc_2:B",
+   "green",
+   []
+  ],
+  [
+   "phase_3:Q",
+   "phase_inc_3:A",
+   "green",
+   []
+  ],
+  [
+   "count_carry_3:OUT",
+   "phase_inc_3:B",
+   "green",
+   []
+  ],
+  [
+   "phase_0:NOTQ",
+   "phase_next_0:A",
+   "violet",
+   []
+  ],
+  [
+   "phase_advance:OUT",
+   "phase_next_0:B",
+   "green",
+   []
+  ],
+  [
+   "phase_next_0:OUT",
+   "phase_0:D",
+   "green",
+   []
+  ],
+  [
+   "phase_inc_1:OUT",
+   "phase_next_1:A",
+   "green",
+   []
+  ],
+  [
+   "phase_advance:OUT",
+   "phase_next_1:B",
+   "green",
+   []
+  ],
+  [
+   "phase_next_1:OUT",
+   "phase_1:D",
+   "green",
+   []
+  ],
+  [
+   "phase_inc_2:OUT",
+   "phase_next_2:A",
+   "green",
+   []
+  ],
+  [
+   "phase_advance:OUT",
+   "phase_next_2:B",
+   "green",
+   []
+  ],
+  [
+   "phase_next_2:OUT",
+   "phase_2:D",
+   "green",
+   []
+  ],
+  [
+   "phase_inc_3:OUT",
+   "phase_next_3:A",
+   "green",
+   []
+  ],
+  [
+   "phase_advance:OUT",
+   "phase_next_3:B",
+   "green",
+   []
+  ],
+  [
+   "phase_next_3:OUT",
+   "phase_3:D",
+   "green",
+   []
+  ],
+  [
+   "phase_0:Q",
+   "low_two_zero:A",
+   "green",
+   []
+  ],
+  [
+   "phase_1:Q",
+   "low_two_zero:B",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "high_two_zero:A",
+   "green",
+   []
+  ],
+  [
+   "phase_3:Q",
+   "high_two_zero:B",
+   "green",
+   []
+  ],
+  [
+   "low_two_zero:OUT",
+   "phase_zero:A",
+   "green",
+   []
+  ],
+  [
+   "high_two_zero:OUT",
+   "phase_zero:B",
+   "green",
+   []
+  ],
+  [
+   "phase_0:Q",
+   "chips_4_to_7:A",
+   "green",
+   []
+  ],
+  [
+   "phase_1:Q",
+   "chips_4_to_7:B",
+   "green",
+   []
+  ],
+  [
+   "rail1:VCC",
+   "chips_0_to_7:A",
+   "",
+   []
+  ],
+  [
+   "chips_4_to_7:OUT",
+   "chips_0_to_7:B",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "chips_0_to_7:SEL",
+   "orange",
+   []
+  ],
+  [
+   "phase_0:NOTQ",
+   "chips_8_to_15:A",
+   "violet",
+   []
+  ],
+  [
+   "low_two_zero:OUT",
+   "chips_8_to_15:B",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "chips_8_to_15:SEL",
+   "orange",
+   []
+  ],
+  [
+   "chips_0_to_7:OUT",
+   "barker_tx:A",
+   "green",
+   []
+  ],
+  [
+   "chips_8_to_15:OUT",
+   "barker_tx:B",
+   "green",
+   []
+  ],
+  [
+   "phase_3:Q",
+   "barker_tx:SEL",
+   "orange",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "first_wrap_seen:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "history_ready:CLK",
+   "",
+   []
+  ],
+  [
+   "first_wrap_seen:Q",
+   "wrap_seen_hold:A",
+   "green",
+   []
+  ],
+  [
+   "phase_wrap:OUT",
+   "wrap_seen_hold:B",
+   "green",
+   []
+  ],
+  [
+   "wrap_seen_hold:OUT",
+   "wrap_seen_next:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "wrap_seen_next:B",
+   "",
+   []
+  ],
+  [
+   "wrap_seen_next:OUT",
+   "first_wrap_seen:D",
+   "green",
+   []
+  ],
+  [
+   "first_wrap_seen:Q",
+   "second_wrap:A",
+   "green",
+   []
+  ],
+  [
+   "phase_wrap:OUT",
+   "second_wrap:B",
+   "green",
+   []
+  ],
+  [
+   "history_ready:Q",
+   "ready_hold:A",
+   "green",
+   []
+  ],
+  [
+   "second_wrap:OUT",
+   "ready_hold:B",
+   "green",
+   []
+  ],
+  [
+   "ready_hold:OUT",
+   "ready_next:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "ready_next:B",
+   "",
+   []
+  ],
+  [
+   "ready_next:OUT",
+   "history_ready:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_1:CLK",
+   "",
+   []
+  ],
+  [
+   "barker_tx:OUT",
+   "tx_clear_1:A",
+   "",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_1:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_1:OUT",
+   "tx_delay_1:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_2:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_1:Q",
+   "tx_clear_2:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_2:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_2:OUT",
+   "tx_delay_2:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_3:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_2:Q",
+   "tx_clear_3:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_3:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_3:OUT",
+   "tx_delay_3:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_4:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_3:Q",
+   "tx_clear_4:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_4:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_4:OUT",
+   "tx_delay_4:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_5:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_4:Q",
+   "tx_clear_5:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_5:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_5:OUT",
+   "tx_delay_5:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_6:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_5:Q",
+   "tx_clear_6:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_6:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_6:OUT",
+   "tx_delay_6:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_7:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_6:Q",
+   "tx_clear_7:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_7:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_7:OUT",
+   "tx_delay_7:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_8:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_7:Q",
+   "tx_clear_8:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_8:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_8:OUT",
+   "tx_delay_8:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_9:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_8:Q",
+   "tx_clear_9:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_9:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_9:OUT",
+   "tx_delay_9:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_10:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_9:Q",
+   "tx_clear_10:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_10:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_10:OUT",
+   "tx_delay_10:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_11:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_10:Q",
+   "tx_clear_11:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_11:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_11:OUT",
+   "tx_delay_11:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "tx_delay_12:CLK",
+   "",
+   []
+  ],
+  [
+   "tx_delay_11:Q",
+   "tx_clear_12:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "tx_clear_12:B",
+   "",
+   []
+  ],
+  [
+   "tx_clear_12:OUT",
+   "tx_delay_12:D",
+   "green",
+   []
+  ],
+  [
+   "barker_tx:OUT",
+   "tap_l0_0:A",
+   "",
+   []
+  ],
+  [
+   "tx_delay_1:Q",
+   "tap_l0_0:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_0:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_2:Q",
+   "tap_l0_1:A",
+   "green",
+   []
+  ],
+  [
+   "tx_delay_3:Q",
+   "tap_l0_1:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_1:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_4:Q",
+   "tap_l0_2:A",
+   "green",
+   []
+  ],
+  [
+   "tx_delay_5:Q",
+   "tap_l0_2:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_2:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_6:Q",
+   "tap_l0_3:A",
+   "green",
+   []
+  ],
+  [
+   "tx_delay_7:Q",
+   "tap_l0_3:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_3:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_8:Q",
+   "tap_l0_4:A",
+   "green",
+   []
+  ],
+  [
+   "tx_delay_9:Q",
+   "tap_l0_4:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_4:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_10:Q",
+   "tap_l0_5:A",
+   "green",
+   []
+  ],
+  [
+   "tx_delay_11:Q",
+   "tap_l0_5:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_5:SEL",
+   "",
+   []
+  ],
+  [
+   "tx_delay_12:Q",
+   "tap_l0_6:A",
+   "green",
+   []
+  ],
+  [
+   "rail0:GND",
+   "tap_l0_6:B",
+   "",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "tap_l0_6:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l0_0:OUT",
+   "tap_l1_0:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l0_1:OUT",
+   "tap_l1_0:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "tap_l1_0:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l0_2:OUT",
+   "tap_l1_1:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l0_3:OUT",
+   "tap_l1_1:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "tap_l1_1:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l0_4:OUT",
+   "tap_l1_2:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l0_5:OUT",
+   "tap_l1_2:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "tap_l1_2:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l0_6:OUT",
+   "tap_l1_3:A",
+   "green",
+   []
+  ],
+  [
+   "rail0:GND",
+   "tap_l1_3:B",
+   "",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "tap_l1_3:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l1_0:OUT",
+   "tap_l2_0:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l1_1:OUT",
+   "tap_l2_0:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN2",
+   "tap_l2_0:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l1_2:OUT",
+   "tap_l2_1:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l1_3:OUT",
+   "tap_l2_1:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN2",
+   "tap_l2_1:SEL",
+   "",
+   []
+  ],
+  [
+   "tap_l2_0:OUT",
+   "tap_l3_0:A",
+   "green",
+   []
+  ],
+  [
+   "tap_l2_1:OUT",
+   "tap_l3_0:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN3",
+   "tap_l3_0:SEL",
+   "",
+   []
+  ],
+  [
+   "ttin:IN3",
+   "delay_ge_12:A",
+   "",
+   []
+  ],
+  [
+   "ttin:IN2",
+   "delay_ge_12:B",
+   "",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "delay_low_nonzero:A",
+   "",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "delay_low_nonzero:B",
+   "",
+   []
+  ],
+  [
+   "delay_ge_12:OUT",
+   "delay_valid:A",
+   "green",
+   []
+  ],
+  [
+   "delay_low_nonzero:OUT",
+   "delay_valid:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_0:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_1:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_2:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_3:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_4:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_5:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "lfsr_6:CLK",
+   "",
+   []
+  ],
+  [
+   "lfsr_6:Q",
+   "lfsr_feedback:A",
+   "green",
+   []
+  ],
+  [
+   "lfsr_5:Q",
+   "lfsr_feedback:B",
+   "green",
+   []
+  ],
+  [
+   "lfsr_feedback:OUT",
+   "seed_low_bit:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:NOTQ",
+   "seed_low_bit:B",
+   "",
+   []
+  ],
+  [
+   "seed_low_bit:OUT",
+   "lfsr_0:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_0:Q",
+   "lfsr_next_1:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_1:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_1:OUT",
+   "lfsr_1:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_1:Q",
+   "lfsr_next_2:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_2:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_2:OUT",
+   "lfsr_2:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_2:Q",
+   "lfsr_next_3:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_3:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_3:OUT",
+   "lfsr_3:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_3:Q",
+   "lfsr_next_4:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_4:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_4:OUT",
+   "lfsr_4:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_4:Q",
+   "lfsr_next_5:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_5:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_5:OUT",
+   "lfsr_5:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_5:Q",
+   "lfsr_next_6:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "lfsr_next_6:B",
+   "",
+   []
+  ],
+  [
+   "lfsr_next_6:OUT",
+   "lfsr_6:D",
+   "green",
+   []
+  ],
+  [
+   "lfsr_0:Q",
+   "two_ones:A",
+   "green",
+   []
+  ],
+  [
+   "lfsr_1:Q",
+   "two_ones:B",
+   "green",
+   []
+  ],
+  [
+   "two_ones:OUT",
+   "three_ones:A",
+   "green",
+   []
+  ],
+  [
+   "lfsr_2:Q",
+   "three_ones:B",
+   "green",
+   []
+  ],
+  [
+   "three_ones:OUT",
+   "four_ones:A",
+   "green",
+   []
+  ],
+  [
+   "lfsr_3:Q",
+   "four_ones:B",
+   "green",
+   []
+  ],
+  [
+   "rail0:GND",
+   "off_or_low:A",
+   "",
+   []
+  ],
+  [
+   "four_ones:OUT",
+   "off_or_low:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN4",
+   "off_or_low:SEL",
+   "",
+   []
+  ],
+  [
+   "three_ones:OUT",
+   "medium_or_high:A",
+   "green",
+   []
+  ],
+  [
+   "two_ones:OUT",
+   "medium_or_high:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN4",
+   "medium_or_high:SEL",
+   "",
+   []
+  ],
+  [
+   "off_or_low:OUT",
+   "noise_flip:A",
+   "green",
+   []
+  ],
+  [
+   "medium_or_high:OUT",
+   "noise_flip:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN5",
+   "noise_flip:SEL",
+   "",
+   []
+  ],
+  [
+   "noise_flip:OUT",
+   "fault_flip:A",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN7",
+   "fault_flip:B",
+   "",
+   []
+  ],
+  [
+   "fault_flip:OUT",
+   "received_chip:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_1:CLK",
+   "",
+   []
+  ],
+  [
+   "received_chip:OUT",
+   "rx_clear_1:A",
+   "",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_1:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_1:OUT",
+   "rx_history_1:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_2:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_1:Q",
+   "rx_clear_2:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_2:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_2:OUT",
+   "rx_history_2:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_3:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_2:Q",
+   "rx_clear_3:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_3:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_3:OUT",
+   "rx_history_3:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_4:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_3:Q",
+   "rx_clear_4:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_4:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_4:OUT",
+   "rx_history_4:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_5:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_4:Q",
+   "rx_clear_5:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_5:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_5:OUT",
+   "rx_history_5:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_6:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_5:Q",
+   "rx_clear_6:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_6:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_6:OUT",
+   "rx_history_6:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_7:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_6:Q",
+   "rx_clear_7:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_7:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_7:OUT",
+   "rx_history_7:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_8:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_7:Q",
+   "rx_clear_8:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_8:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_8:OUT",
+   "rx_history_8:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_9:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_8:Q",
+   "rx_clear_9:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_9:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_9:OUT",
+   "rx_history_9:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_10:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_9:Q",
+   "rx_clear_10:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_10:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_10:OUT",
+   "rx_history_10:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_11:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_10:Q",
+   "rx_clear_11:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_11:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_11:OUT",
+   "rx_history_11:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "rx_history_12:CLK",
+   "",
+   []
+  ],
+  [
+   "rx_history_11:Q",
+   "rx_clear_12:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "rx_clear_12:B",
+   "",
+   []
+  ],
+  [
+   "rx_clear_12:OUT",
+   "rx_history_12:D",
+   "green",
+   []
+  ],
+  [
+   "rx_history_12:Q",
+   "fa_a_propagate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_11:Q",
+   "fa_a_propagate:B",
+   "",
+   []
+  ],
+  [
+   "rx_history_12:Q",
+   "fa_a_generate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_11:Q",
+   "fa_a_generate:B",
+   "",
+   []
+  ],
+  [
+   "fa_a_propagate:OUT",
+   "fa_a_sum:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_10:Q",
+   "fa_a_sum:B",
+   "",
+   []
+  ],
+  [
+   "fa_a_propagate:OUT",
+   "fa_a_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_10:Q",
+   "fa_a_transfer:B",
+   "",
+   []
+  ],
+  [
+   "fa_a_generate:OUT",
+   "fa_a_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_a_transfer:OUT",
+   "fa_a_carry:B",
+   "green",
+   []
+  ],
+  [
+   "rx_history_9:Q",
+   "fa_b_propagate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_8:Q",
+   "fa_b_propagate:B",
+   "",
+   []
+  ],
+  [
+   "rx_history_9:Q",
+   "fa_b_generate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_8:Q",
+   "fa_b_generate:B",
+   "",
+   []
+  ],
+  [
+   "fa_b_propagate:OUT",
+   "fa_b_sum:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_7:NOTQ",
+   "fa_b_sum:B",
+   "",
+   []
+  ],
+  [
+   "fa_b_propagate:OUT",
+   "fa_b_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_7:NOTQ",
+   "fa_b_transfer:B",
+   "",
+   []
+  ],
+  [
+   "fa_b_generate:OUT",
+   "fa_b_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_b_transfer:OUT",
+   "fa_b_carry:B",
+   "green",
+   []
+  ],
+  [
+   "rx_history_6:NOTQ",
+   "fa_c_propagate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_5:Q",
+   "fa_c_propagate:B",
+   "",
+   []
+  ],
+  [
+   "rx_history_6:NOTQ",
+   "fa_c_generate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_5:Q",
+   "fa_c_generate:B",
+   "",
+   []
+  ],
+  [
+   "fa_c_propagate:OUT",
+   "fa_c_sum:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_4:Q",
+   "fa_c_sum:B",
+   "",
+   []
+  ],
+  [
+   "fa_c_propagate:OUT",
+   "fa_c_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_4:Q",
+   "fa_c_transfer:B",
+   "",
+   []
+  ],
+  [
+   "fa_c_generate:OUT",
+   "fa_c_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_c_transfer:OUT",
+   "fa_c_carry:B",
+   "green",
+   []
+  ],
+  [
+   "rx_history_3:NOTQ",
+   "fa_d_propagate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_2:Q",
+   "fa_d_propagate:B",
+   "",
+   []
+  ],
+  [
+   "rx_history_3:NOTQ",
+   "fa_d_generate:A",
+   "",
+   []
+  ],
+  [
+   "rx_history_2:Q",
+   "fa_d_generate:B",
+   "",
+   []
+  ],
+  [
+   "fa_d_propagate:OUT",
+   "fa_d_sum:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_1:NOTQ",
+   "fa_d_sum:B",
+   "",
+   []
+  ],
+  [
+   "fa_d_propagate:OUT",
+   "fa_d_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "rx_history_1:NOTQ",
+   "fa_d_transfer:B",
+   "",
+   []
+  ],
+  [
+   "fa_d_generate:OUT",
+   "fa_d_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_d_transfer:OUT",
+   "fa_d_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_a_sum:OUT",
+   "fa_e_propagate:A",
+   "green",
+   []
+  ],
+  [
+   "fa_b_sum:OUT",
+   "fa_e_propagate:B",
+   "green",
+   []
+  ],
+  [
+   "fa_a_sum:OUT",
+   "fa_e_generate:A",
+   "green",
+   []
+  ],
+  [
+   "fa_b_sum:OUT",
+   "fa_e_generate:B",
+   "green",
+   []
+  ],
+  [
+   "fa_e_propagate:OUT",
+   "fa_e_sum:A",
+   "green",
+   []
+  ],
+  [
+   "fa_c_sum:OUT",
+   "fa_e_sum:B",
+   "green",
+   []
+  ],
+  [
+   "fa_e_propagate:OUT",
+   "fa_e_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "fa_c_sum:OUT",
+   "fa_e_transfer:B",
+   "green",
+   []
+  ],
+  [
+   "fa_e_generate:OUT",
+   "fa_e_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_e_transfer:OUT",
+   "fa_e_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_d_sum:OUT",
+   "fa_f_propagate:A",
+   "green",
+   []
+  ],
+  [
+   "fa_e_sum:OUT",
+   "fa_f_propagate:B",
+   "green",
+   []
+  ],
+  [
+   "fa_d_sum:OUT",
+   "fa_f_generate:A",
+   "green",
+   []
+  ],
+  [
+   "fa_e_sum:OUT",
+   "fa_f_generate:B",
+   "green",
+   []
+  ],
+  [
+   "fa_f_propagate:OUT",
+   "fa_f_sum:A",
+   "green",
+   []
+  ],
+  [
+   "received_chip:OUT",
+   "fa_f_sum:B",
+   "",
+   []
+  ],
+  [
+   "fa_f_propagate:OUT",
+   "fa_f_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "received_chip:OUT",
+   "fa_f_transfer:B",
+   "",
+   []
+  ],
+  [
+   "fa_f_generate:OUT",
+   "fa_f_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_f_transfer:OUT",
+   "fa_f_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_a_carry:OUT",
+   "fa_g_propagate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_b_carry:OUT",
+   "fa_g_propagate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_a_carry:OUT",
+   "fa_g_generate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_b_carry:OUT",
+   "fa_g_generate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_g_propagate:OUT",
+   "fa_g_sum:A",
+   "green",
+   []
+  ],
+  [
+   "fa_c_carry:OUT",
+   "fa_g_sum:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_g_propagate:OUT",
+   "fa_g_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "fa_c_carry:OUT",
+   "fa_g_transfer:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_g_generate:OUT",
+   "fa_g_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_g_transfer:OUT",
+   "fa_g_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_d_carry:OUT",
+   "fa_h_propagate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_e_carry:OUT",
+   "fa_h_propagate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_d_carry:OUT",
+   "fa_h_generate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_e_carry:OUT",
+   "fa_h_generate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_h_propagate:OUT",
+   "fa_h_sum:A",
+   "green",
+   []
+  ],
+  [
+   "fa_f_carry:OUT",
+   "fa_h_sum:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_h_propagate:OUT",
+   "fa_h_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "fa_f_carry:OUT",
+   "fa_h_transfer:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_h_generate:OUT",
+   "fa_h_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_h_transfer:OUT",
+   "fa_h_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_g_sum:OUT",
+   "ha_j_sum:A",
+   "green",
+   []
+  ],
+  [
+   "fa_h_sum:OUT",
+   "ha_j_sum:B",
+   "green",
+   []
+  ],
+  [
+   "fa_g_sum:OUT",
+   "ha_j_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_h_sum:OUT",
+   "ha_j_carry:B",
+   "green",
+   []
+  ],
+  [
+   "fa_g_carry:OUT",
+   "fa_k_propagate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_h_carry:OUT",
+   "fa_k_propagate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_g_carry:OUT",
+   "fa_k_generate:A",
+   "orange",
+   []
+  ],
+  [
+   "fa_h_carry:OUT",
+   "fa_k_generate:B",
+   "orange",
+   []
+  ],
+  [
+   "fa_k_propagate:OUT",
+   "fa_k_sum:A",
+   "green",
+   []
+  ],
+  [
+   "ha_j_carry:OUT",
+   "fa_k_sum:B",
+   "green",
+   []
+  ],
+  [
+   "fa_k_propagate:OUT",
+   "fa_k_transfer:A",
+   "green",
+   []
+  ],
+  [
+   "ha_j_carry:OUT",
+   "fa_k_transfer:B",
+   "green",
+   []
+  ],
+  [
+   "fa_k_generate:OUT",
+   "fa_k_carry:A",
+   "green",
+   []
+  ],
+  [
+   "fa_k_transfer:OUT",
+   "fa_k_carry:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "score_0:CLK",
+   "",
+   []
+  ],
+  [
+   "fa_f_sum:OUT",
+   "score_next_0:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "score_next_0:B",
+   "",
+   []
+  ],
+  [
+   "score_next_0:OUT",
+   "score_0:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "score_1:CLK",
+   "",
+   []
+  ],
+  [
+   "ha_j_sum:OUT",
+   "score_next_1:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "score_next_1:B",
+   "",
+   []
+  ],
+  [
+   "score_next_1:OUT",
+   "score_1:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "score_2:CLK",
+   "",
+   []
+  ],
+  [
+   "fa_k_sum:OUT",
+   "score_next_2:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "score_next_2:B",
+   "",
+   []
+  ],
+  [
+   "score_next_2:OUT",
+   "score_2:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "score_3:CLK",
+   "",
+   []
+  ],
+  [
+   "fa_k_carry:OUT",
+   "score_next_3:A",
+   "orange",
+   []
+  ],
+  [
+   "run_q:Q",
+   "score_next_3:B",
+   "",
+   []
+  ],
+  [
+   "score_next_3:OUT",
+   "score_3:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_score_0:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_score_1:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_score_2:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_score_3:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_bin_0:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_bin_1:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_bin_2:CLK",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "best_bin_3:CLK",
+   "",
+   []
+  ],
+  [
+   "score_0:Q",
+   "compare_diff_0:A",
+   "",
+   []
+  ],
+  [
+   "best_score_0:Q",
+   "compare_diff_0:B",
+   "green",
+   []
+  ],
+  [
+   "rail0:GND",
+   "compare_gt_0:A",
+   "",
+   []
+  ],
+  [
+   "score_0:Q",
+   "compare_gt_0:B",
+   "",
+   []
+  ],
+  [
+   "compare_diff_0:OUT",
+   "compare_gt_0:SEL",
+   "orange",
+   []
+  ],
+  [
+   "score_1:Q",
+   "compare_diff_1:A",
+   "",
+   []
+  ],
+  [
+   "best_score_1:Q",
+   "compare_diff_1:B",
+   "green",
+   []
+  ],
+  [
+   "compare_gt_0:OUT",
+   "compare_gt_1:A",
+   "green",
+   []
+  ],
+  [
+   "score_1:Q",
+   "compare_gt_1:B",
+   "",
+   []
+  ],
+  [
+   "compare_diff_1:OUT",
+   "compare_gt_1:SEL",
+   "orange",
+   []
+  ],
+  [
+   "score_2:Q",
+   "compare_diff_2:A",
+   "",
+   []
+  ],
+  [
+   "best_score_2:Q",
+   "compare_diff_2:B",
+   "green",
+   []
+  ],
+  [
+   "compare_gt_1:OUT",
+   "compare_gt_2:A",
+   "green",
+   []
+  ],
+  [
+   "score_2:Q",
+   "compare_gt_2:B",
+   "",
+   []
+  ],
+  [
+   "compare_diff_2:OUT",
+   "compare_gt_2:SEL",
+   "orange",
+   []
+  ],
+  [
+   "score_3:Q",
+   "compare_diff_3:A",
+   "",
+   []
+  ],
+  [
+   "best_score_3:Q",
+   "compare_diff_3:B",
+   "green",
+   []
+  ],
+  [
+   "compare_gt_2:OUT",
+   "compare_gt_3:A",
+   "green",
+   []
+  ],
+  [
+   "score_3:Q",
+   "compare_gt_3:B",
+   "",
+   []
+  ],
+  [
+   "compare_diff_3:OUT",
+   "compare_gt_3:SEL",
+   "orange",
+   []
+  ],
+  [
+   "phase_zero:OUT",
+   "replace_winner:A",
+   "",
+   []
+  ],
+  [
+   "compare_gt_3:OUT",
+   "replace_winner:B",
+   "green",
+   []
+  ],
+  [
+   "best_score_0:Q",
+   "candidate_score_0:A",
+   "green",
+   []
+  ],
+  [
+   "score_0:Q",
+   "candidate_score_0:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_score_0:SEL",
+   "orange",
+   []
+  ],
+  [
+   "best_bin_0:Q",
+   "candidate_bin_0:A",
+   "green",
+   []
+  ],
+  [
+   "phase_0:Q",
+   "candidate_bin_0:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_bin_0:SEL",
+   "orange",
+   []
+  ],
+  [
+   "candidate_score_0:OUT",
+   "best_score_0:D",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_0:OUT",
+   "best_bin_0:D",
+   "green",
+   []
+  ],
+  [
+   "best_score_1:Q",
+   "candidate_score_1:A",
+   "green",
+   []
+  ],
+  [
+   "score_1:Q",
+   "candidate_score_1:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_score_1:SEL",
+   "orange",
+   []
+  ],
+  [
+   "best_bin_1:Q",
+   "candidate_bin_1:A",
+   "green",
+   []
+  ],
+  [
+   "phase_1:Q",
+   "candidate_bin_1:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_bin_1:SEL",
+   "orange",
+   []
+  ],
+  [
+   "candidate_score_1:OUT",
+   "best_score_1:D",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_1:OUT",
+   "best_bin_1:D",
+   "green",
+   []
+  ],
+  [
+   "best_score_2:Q",
+   "candidate_score_2:A",
+   "green",
+   []
+  ],
+  [
+   "score_2:Q",
+   "candidate_score_2:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_score_2:SEL",
+   "orange",
+   []
+  ],
+  [
+   "best_bin_2:Q",
+   "candidate_bin_2:A",
+   "green",
+   []
+  ],
+  [
+   "phase_2:Q",
+   "candidate_bin_2:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_bin_2:SEL",
+   "orange",
+   []
+  ],
+  [
+   "candidate_score_2:OUT",
+   "best_score_2:D",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_2:OUT",
+   "best_bin_2:D",
+   "green",
+   []
+  ],
+  [
+   "best_score_3:Q",
+   "candidate_score_3:A",
+   "green",
+   []
+  ],
+  [
+   "score_3:Q",
+   "candidate_score_3:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_score_3:SEL",
+   "orange",
+   []
+  ],
+  [
+   "best_bin_3:Q",
+   "candidate_bin_3:A",
+   "green",
+   []
+  ],
+  [
+   "phase_3:Q",
+   "candidate_bin_3:B",
+   "",
+   []
+  ],
+  [
+   "replace_winner:OUT",
+   "candidate_bin_3:SEL",
+   "orange",
+   []
+  ],
+  [
+   "candidate_score_3:OUT",
+   "best_score_3:D",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_3:OUT",
+   "best_bin_3:D",
+   "green",
+   []
+  ],
+  [
+   "candidate_score_3:OUT",
+   "peak_at_least_12:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_score_3:OUT",
+   "threshold_13_high:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_score_2:OUT",
+   "threshold_13_high:B",
+   "green",
+   []
+  ],
+  [
+   "candidate_score_1:OUT",
+   "threshold_13_not1:IN",
+   "green",
+   []
+  ],
+  [
+   "candidate_score_0:OUT",
+   "threshold_13_low:A",
+   "green",
+   []
+  ],
+  [
+   "threshold_13_not1:OUT",
+   "threshold_13_low:B",
+   "green",
+   []
+  ],
+  [
+   "threshold_13_high:OUT",
+   "peak_exact_13:A",
+   "green",
+   []
+  ],
+  [
+   "threshold_13_low:OUT",
+   "peak_exact_13:B",
+   "green",
+   []
+  ],
+  [
+   "peak_at_least_12:OUT",
+   "peak_passes:A",
+   "green",
+   []
+  ],
+  [
+   "peak_exact_13:OUT",
+   "peak_passes:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:IN6",
+   "peak_passes:SEL",
+   "",
+   []
+  ],
+  [
+   "history_ready:Q",
+   "detector_armed:A",
+   "",
+   []
+  ],
+  [
+   "detector_armed:OUT",
+   "bin0_marker:A",
+   "green",
+   []
+  ],
+  [
+   "phase_zero:OUT",
+   "bin0_marker:B",
+   "",
+   []
+  ],
+  [
+   "detector_armed:OUT",
+   "frame_commit:A",
+   "green",
+   []
+  ],
+  [
+   "phase_wrap:OUT",
+   "frame_commit:B",
+   "",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "accept_frame:A",
+   "green",
+   []
+  ],
+  [
+   "peak_passes:OUT",
+   "accept_frame:B",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "accepted_pulse:CLK",
+   "",
+   []
+  ],
+  [
+   "accept_frame:OUT",
+   "hit_next:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "hit_next:B",
+   "",
+   []
+  ],
+  [
+   "hit_next:OUT",
+   "accepted_pulse:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "display_valid:CLK",
+   "",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "hold_valid:A",
+   "green",
+   []
+  ],
+  [
+   "peak_passes:OUT",
+   "hold_valid:B",
+   "green",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "hold_valid:SEL",
+   "orange",
+   []
+  ],
+  [
+   "hold_valid:OUT",
+   "valid_next:A",
+   "green",
+   []
+  ],
+  [
+   "run_q:Q",
+   "valid_next:B",
+   "",
+   []
+  ],
+  [
+   "valid_next:OUT",
+   "display_valid:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "display_bin_0:CLK",
+   "",
+   []
+  ],
+  [
+   "display_bin_0:Q",
+   "hold_bin_0:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_0:OUT",
+   "hold_bin_0:B",
+   "",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "hold_bin_0:SEL",
+   "",
+   []
+  ],
+  [
+   "hold_bin_0:OUT",
+   "display_bin_0:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "display_bin_1:CLK",
+   "",
+   []
+  ],
+  [
+   "display_bin_1:Q",
+   "hold_bin_1:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_1:OUT",
+   "hold_bin_1:B",
+   "",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "hold_bin_1:SEL",
+   "",
+   []
+  ],
+  [
+   "hold_bin_1:OUT",
+   "display_bin_1:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "display_bin_2:CLK",
+   "",
+   []
+  ],
+  [
+   "display_bin_2:Q",
+   "hold_bin_2:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_2:OUT",
+   "hold_bin_2:B",
+   "",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "hold_bin_2:SEL",
+   "",
+   []
+  ],
+  [
+   "hold_bin_2:OUT",
+   "display_bin_2:D",
+   "green",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "display_bin_3:CLK",
+   "",
+   []
+  ],
+  [
+   "display_bin_3:Q",
+   "hold_bin_3:A",
+   "green",
+   []
+  ],
+  [
+   "candidate_bin_3:OUT",
+   "hold_bin_3:B",
+   "",
+   []
+  ],
+  [
+   "frame_commit:OUT",
+   "hold_bin_3:SEL",
+   "",
+   []
+  ],
+  [
+   "hold_bin_3:OUT",
+   "display_bin_3:D",
+   "green",
+   []
+  ],
+  [
+   "display_bin_0:NOTQ",
+   "decode_lo_0:A",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_1:NOTQ",
+   "decode_lo_0:B",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_0:Q",
+   "decode_lo_1:A",
+   "green",
+   []
+  ],
+  [
+   "display_bin_1:NOTQ",
+   "decode_lo_1:B",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_0:NOTQ",
+   "decode_lo_2:A",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_1:Q",
+   "decode_lo_2:B",
+   "green",
+   []
+  ],
+  [
+   "display_bin_0:Q",
+   "decode_lo_3:A",
+   "green",
+   []
+  ],
+  [
+   "display_bin_1:Q",
+   "decode_lo_3:B",
+   "green",
+   []
+  ],
+  [
+   "display_bin_2:NOTQ",
+   "decode_hi_0:A",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_3:NOTQ",
+   "decode_hi_0:B",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_2:Q",
+   "decode_hi_1:A",
+   "green",
+   []
+  ],
+  [
+   "display_bin_3:NOTQ",
+   "decode_hi_1:B",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_2:NOTQ",
+   "decode_hi_2:A",
+   "violet",
+   []
+  ],
+  [
+   "display_bin_3:Q",
+   "decode_hi_2:B",
+   "green",
+   []
+  ],
+  [
+   "display_bin_2:Q",
+   "decode_hi_3:A",
+   "green",
+   []
+  ],
+  [
+   "display_bin_3:Q",
+   "decode_hi_3:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_0:OUT",
+   "digit_0:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_0:OUT",
+   "digit_0:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_1:OUT",
+   "digit_1:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_0:OUT",
+   "digit_1:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_2:OUT",
+   "digit_2:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_0:OUT",
+   "digit_2:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_3:OUT",
+   "digit_3:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_0:OUT",
+   "digit_3:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_0:OUT",
+   "digit_4:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_1:OUT",
+   "digit_4:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_1:OUT",
+   "digit_5:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_1:OUT",
+   "digit_5:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_2:OUT",
+   "digit_6:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_1:OUT",
+   "digit_6:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_3:OUT",
+   "digit_7:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_1:OUT",
+   "digit_7:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_0:OUT",
+   "digit_8:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_2:OUT",
+   "digit_8:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_1:OUT",
+   "digit_9:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_2:OUT",
+   "digit_9:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_2:OUT",
+   "digit_10:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_2:OUT",
+   "digit_10:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_3:OUT",
+   "digit_11:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_2:OUT",
+   "digit_11:B",
+   "green",
+   []
+  ],
+  [
+   "decode_lo_0:OUT",
+   "digit_12:A",
+   "green",
+   []
+  ],
+  [
+   "decode_hi_3:OUT",
+   "digit_12:B",
+   "green",
+   []
+  ],
+  [
+   "digit_1:OUT",
+   "seg_a_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_4:OUT",
+   "seg_a_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_a_term_0:OUT",
+   "seg_a_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_11:OUT",
+   "seg_a_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_a_term_1:OUT",
+   "seg_a_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_a:A",
+   "",
+   []
+  ],
+  [
+   "seg_a_lit:OUT",
+   "segment_a:B",
+   "green",
+   []
+  ],
+  [
+   "segment_a:OUT",
+   "ttout:OUT0",
+   "",
+   []
+  ],
+  [
+   "digit_5:OUT",
+   "seg_b_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_6:OUT",
+   "seg_b_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_b_term_0:OUT",
+   "seg_b_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_11:OUT",
+   "seg_b_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_b_term_1:OUT",
+   "seg_b_term_2:A",
+   "green",
+   []
+  ],
+  [
+   "digit_12:OUT",
+   "seg_b_term_2:B",
+   "green",
+   []
+  ],
+  [
+   "seg_b_term_2:OUT",
+   "seg_b_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_b:A",
+   "",
+   []
+  ],
+  [
+   "seg_b_lit:OUT",
+   "segment_b:B",
+   "green",
+   []
+  ],
+  [
+   "segment_b:OUT",
+   "ttout:OUT1",
+   "",
+   []
+  ],
+  [
+   "digit_2:OUT",
+   "seg_c_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_12:OUT",
+   "seg_c_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_c_term_0:OUT",
+   "seg_c_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_c:A",
+   "",
+   []
+  ],
+  [
+   "seg_c_lit:OUT",
+   "segment_c:B",
+   "green",
+   []
+  ],
+  [
+   "segment_c:OUT",
+   "ttout:OUT2",
+   "",
+   []
+  ],
+  [
+   "digit_1:OUT",
+   "seg_d_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_4:OUT",
+   "seg_d_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_d_term_0:OUT",
+   "seg_d_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_7:OUT",
+   "seg_d_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_d_term_1:OUT",
+   "seg_d_term_2:A",
+   "green",
+   []
+  ],
+  [
+   "digit_10:OUT",
+   "seg_d_term_2:B",
+   "green",
+   []
+  ],
+  [
+   "seg_d_term_2:OUT",
+   "seg_d_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_d:A",
+   "",
+   []
+  ],
+  [
+   "seg_d_lit:OUT",
+   "segment_d:B",
+   "green",
+   []
+  ],
+  [
+   "segment_d:OUT",
+   "ttout:OUT3",
+   "",
+   []
+  ],
+  [
+   "digit_1:OUT",
+   "seg_e_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_3:OUT",
+   "seg_e_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_e_term_0:OUT",
+   "seg_e_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_4:OUT",
+   "seg_e_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_e_term_1:OUT",
+   "seg_e_term_2:A",
+   "green",
+   []
+  ],
+  [
+   "digit_5:OUT",
+   "seg_e_term_2:B",
+   "green",
+   []
+  ],
+  [
+   "seg_e_term_2:OUT",
+   "seg_e_term_3:A",
+   "green",
+   []
+  ],
+  [
+   "digit_7:OUT",
+   "seg_e_term_3:B",
+   "green",
+   []
+  ],
+  [
+   "seg_e_term_3:OUT",
+   "seg_e_term_4:A",
+   "green",
+   []
+  ],
+  [
+   "digit_9:OUT",
+   "seg_e_term_4:B",
+   "green",
+   []
+  ],
+  [
+   "seg_e_term_4:OUT",
+   "seg_e_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_e:A",
+   "",
+   []
+  ],
+  [
+   "seg_e_lit:OUT",
+   "segment_e:B",
+   "green",
+   []
+  ],
+  [
+   "segment_e:OUT",
+   "ttout:OUT4",
+   "",
+   []
+  ],
+  [
+   "digit_1:OUT",
+   "seg_f_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_2:OUT",
+   "seg_f_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_f_term_0:OUT",
+   "seg_f_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_3:OUT",
+   "seg_f_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_f_term_1:OUT",
+   "seg_f_term_2:A",
+   "green",
+   []
+  ],
+  [
+   "digit_7:OUT",
+   "seg_f_term_2:B",
+   "green",
+   []
+  ],
+  [
+   "seg_f_term_2:OUT",
+   "seg_f_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "segment_f:A",
+   "",
+   []
+  ],
+  [
+   "seg_f_lit:OUT",
+   "segment_f:B",
+   "green",
+   []
+  ],
+  [
+   "segment_f:OUT",
+   "ttout:OUT5",
+   "",
+   []
+  ],
+  [
+   "digit_0:OUT",
+   "seg_g_term_0:A",
+   "green",
+   []
+  ],
+  [
+   "digit_1:OUT",
+   "seg_g_term_0:B",
+   "green",
+   []
+  ],
+  [
+   "seg_g_term_0:OUT",
+   "seg_g_term_1:A",
+   "green",
+   []
+  ],
+  [
+   "digit_7:OUT",
+   "seg_g_term_1:B",
+   "green",
+   []
+  ],
+  [
+   "seg_g_term_1:OUT",
+   "seg_g_term_2:A",
+   "green",
+   []
+  ],
+  [
+   "digit_12:OUT",
+   "seg_g_term_2:B",
+   "green",
+   []
+  ],
+  [
+   "seg_g_term_2:OUT",
+   "seg_g_lit:IN",
+   "green",
+   []
+  ],
+  [
+   "display_valid:NOTQ",
+   "segment_g:A",
+   "",
+   []
+  ],
+  [
+   "seg_g_lit:OUT",
+   "segment_g:B",
+   "green",
+   []
+  ],
+  [
+   "segment_g:OUT",
+   "ttout:OUT6",
+   "",
+   []
+  ],
+  [
+   "display_valid:Q",
+   "ttout:OUT7",
+   "",
+   []
+  ],
+  [
+   "score_0:Q",
+   "ttio0:OUT",
+   "",
+   []
+  ],
+  [
+   "score_1:Q",
+   "ttio1:OUT",
+   "",
+   []
+  ],
+  [
+   "score_2:Q",
+   "ttio2:OUT",
+   "",
+   []
+  ],
+  [
+   "score_3:Q",
+   "ttio3:OUT",
+   "",
+   []
+  ],
+  [
+   "tx_delay_1:Q",
+   "ttio4:OUT",
+   "",
+   []
+  ],
+  [
+   "bin0_marker:OUT",
+   "ttio6:OUT",
+   "",
+   []
+  ],
+  [
+   "accepted_pulse:Q",
+   "ttio7:OUT",
+   "",
+   []
+  ],
+  [
+   "candidate_score_2:OUT",
+   "peak_at_least_12:B",
+   "green",
+   []
+  ],
+  [
+   "rail0:GND",
+   "ttio5:OE",
+   "",
+   []
+  ],
+  [
+   "rail0:GND",
+   "ttio5:OUT",
+   "",
+   []
+  ],
+  [
+   "ttin:IN1",
+   "ext_code_low:A",
+   "",
+   []
+  ],
+  [
+   "ttin:IN0",
+   "ext_code_low:B",
+   "",
+   []
+  ],
+  [
+   "delay_ge_12:OUT",
+   "ext_selected:A",
+   "green",
+   []
+  ],
+  [
+   "ext_code_low:OUT",
+   "ext_selected:B",
+   "green",
+   []
+  ],
+  [
+   "ttio5:IN",
+   "ext_clear:A",
+   "blue",
+   []
+  ],
+  [
+   "run_q:Q",
+   "ext_clear:B",
+   "",
+   []
+  ],
+  [
+   "ttin:CLK",
+   "ext_echo_sync:CLK",
+   "",
+   []
+  ],
+  [
+   "ext_clear:OUT",
+   "ext_echo_sync:D",
+   "green",
+   []
+  ],
+  [
+   "tap_l3_0:OUT",
+   "echo_source:A",
+   "green",
+   []
+  ],
+  [
+   "ext_echo_sync:Q",
+   "echo_source:B",
+   "blue",
+   []
+  ],
+  [
+   "ext_selected:OUT",
+   "echo_source:SEL",
+   "orange",
+   []
+  ],
+  [
+   "echo_source:OUT",
+   "received_chip:A",
+   "green",
+   []
+  ],
+  [
+   "delay_valid:OUT",
+   "delay_or_ext_ok:A",
+   "green",
+   []
+  ],
+  [
+   "ext_selected:OUT",
+   "delay_or_ext_ok:B",
+   "green",
+   []
+  ],
+  [
+   "delay_or_ext_ok:OUT",
+   "detector_armed:B",
+   "green",
+   []
+  ],
+  [
+   "ttio4:UIO",
+   "ttio5:UIO",
+   "gold",
+   []
+  ]
+ ],
+ "dependencies": {}
+}
