@@ -1,0 +1,48 @@
+# Tiny Tapeout project information (Wokwi project)
+project:
+  wokwi_id: "482555556537585665" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "barker" # Project title
+  author: "Hari MK" # Your name
+  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description: "barker radar" # One line description of what your project does
+  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz: 10000 # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "DELAY0"
+  ui[1]: "DELAY1"
+  ui[2]: "DELAY2"
+  ui[3]: "DELAY3_15EXT"
+  ui[4]: "NOISE0"
+  ui[5]: "NOISE1"
+  ui[6]: "STRICT"
+  ui[7]: "FAULT_FLIP"
+
+  # Outputs
+  uo[0]: "SEG_A"
+  uo[1]: "SEG_B"
+  uo[2]: "SEG_C"
+  uo[3]: "SEG_D"
+  uo[4]: "SEG_E"
+  uo[5]: "SEG_F"
+  uo[6]: "SEG_G"
+  uo[7]: "VALID_DP"
+
+  # Bidirectional pins
+  uio[0]: "SCORE0"
+  uio[1]: "SCORE1"
+  uio[2]: "SCORE2"
+  uio[3]: "SCORE3"
+  uio[4]: "TX_OUT"
+  uio[5]: "RX_IN"
+  uio[6]: "FRAME_BIN0"
+  uio[7]: "HIT"
+
+# Do not change!
+yaml_version: 6
