@@ -1,0 +1,23 @@
+102. Printing statistics.
+
+=== tt_um_bens_ripplecounter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       15        - wires
+       50        - wire bits
+        8        - public wires
+       43        - public wire bits
+        8        - ports
+       43        - port bits
+       31  647.584 cells
+        5   87.808   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        6  381.965   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        1   10.976   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       18  158.054   gf180mcu_fd_sc_mcu7t5v0__tiel
+
+   Chip area for module '\tt_um_bens_ripplecounter': 647.584000
+     of which used for sequential elements: 381.964800 (58.98%)
+
