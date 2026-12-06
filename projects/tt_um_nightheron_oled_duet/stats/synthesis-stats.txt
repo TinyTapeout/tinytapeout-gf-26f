@@ -1,0 +1,49 @@
+145. Printing statistics.
+
+=== tt_um_nightheron_oled_duet ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1120        - wires
+     1155        - wire bits
+      102        - public wires
+      137        - public wire bits
+        8        - ports
+       43        - port bits
+     1136 2.41E+04 cells
+       26  456.602   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       13  285.376   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       16  386.355   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       32  702.464   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      100  1756.16   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       25   603.68   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       50   987.84   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       49  430.259   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       94 5.98E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       13  428.064   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      172 1.89E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       57  875.885   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       27  533.434   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      128 1.69E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       36  632.218   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       16  351.232   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       46 1.01E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       86 1.51E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       12  316.109   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       20  482.944   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       19  500.506   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       14  245.862   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       21  184.397   gf180mcu_fd_sc_mcu7t5v0__tiel
+       10  285.376   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        2   105.37   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       29   763.93   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        7  353.427   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_nightheron_oled_duet': 24109.881600
+     of which used for sequential elements: 5984.115200 (24.82%)
+
