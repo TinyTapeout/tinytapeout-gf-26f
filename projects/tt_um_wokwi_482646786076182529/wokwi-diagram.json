@@ -1,0 +1,1344 @@
+{
+ "version": 1,
+ "author": "tug-of-war",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "board-tt-block-input",
+   "id": "input1",
+   "top": 0,
+   "left": 0,
+   "attrs": {
+    "verilogRole": "input"
+   }
+  },
+  {
+   "type": "board-tt-block-output",
+   "id": "output1",
+   "top": 0,
+   "left": 2000,
+   "attrs": {
+    "verilogRole": "output"
+   }
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "dff1",
+   "top": 0,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "dff2",
+   "top": 80,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not1",
+   "top": 0,
+   "left": 400,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not2",
+   "top": 80,
+   "left": 400,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and1",
+   "top": 0,
+   "left": 500,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and2",
+   "top": 80,
+   "left": 500,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not3",
+   "top": 0,
+   "left": 600,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not4",
+   "top": 80,
+   "left": 600,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and3",
+   "top": 0,
+   "left": 700,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and4",
+   "top": 80,
+   "left": 700,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or1",
+   "top": 160,
+   "left": 800,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not5",
+   "top": 160,
+   "left": 900,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and5",
+   "top": 0,
+   "left": 1000,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and6",
+   "top": 80,
+   "left": 1000,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or2",
+   "top": 40,
+   "left": 1100,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not6",
+   "top": 40,
+   "left": 1200,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-not",
+   "id": "not7",
+   "top": 160,
+   "left": 1200,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and7",
+   "top": 300,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and8",
+   "top": 440,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or3",
+   "top": 510,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and9",
+   "top": 580,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q0",
+   "top": 650,
+   "left": 300,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and10",
+   "top": 300,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and11",
+   "top": 370,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and12",
+   "top": 440,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or4",
+   "top": 510,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or5",
+   "top": 510,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and13",
+   "top": 580,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q1",
+   "top": 650,
+   "left": 430,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and14",
+   "top": 300,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and15",
+   "top": 370,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and16",
+   "top": 440,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or6",
+   "top": 510,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or7",
+   "top": 510,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and17",
+   "top": 580,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q2",
+   "top": 650,
+   "left": 560,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and18",
+   "top": 300,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and19",
+   "top": 370,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and20",
+   "top": 440,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or8",
+   "top": 510,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or9",
+   "top": 510,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and21",
+   "top": 580,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q3",
+   "top": 650,
+   "left": 690,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and22",
+   "top": 300,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and23",
+   "top": 370,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and24",
+   "top": 440,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or10",
+   "top": 510,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or11",
+   "top": 510,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or12",
+   "top": 580,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q4",
+   "top": 650,
+   "left": 820,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and25",
+   "top": 300,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and26",
+   "top": 370,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and27",
+   "top": 440,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or13",
+   "top": 510,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or14",
+   "top": 510,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and28",
+   "top": 580,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q5",
+   "top": 650,
+   "left": 950,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and29",
+   "top": 300,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and30",
+   "top": 370,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and31",
+   "top": 440,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or15",
+   "top": 510,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or16",
+   "top": 510,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and32",
+   "top": 580,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q6",
+   "top": 650,
+   "left": 1080,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and33",
+   "top": 370,
+   "left": 1210,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and34",
+   "top": 440,
+   "left": 1210,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-or-2",
+   "id": "or17",
+   "top": 510,
+   "left": 1210,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-gate-and-2",
+   "id": "and35",
+   "top": 580,
+   "left": 1210,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-flip-flop-d",
+   "id": "q7",
+   "top": 650,
+   "left": 1210,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "input1:IN0",
+   "dff1:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "dff1:CLK",
+   "blue",
+   []
+  ],
+  [
+   "input1:IN1",
+   "dff2:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "dff2:CLK",
+   "blue",
+   []
+  ],
+  [
+   "dff1:Q",
+   "not1:IN",
+   "green",
+   []
+  ],
+  [
+   "dff2:Q",
+   "not2:IN",
+   "green",
+   []
+  ],
+  [
+   "input1:IN0",
+   "and1:A",
+   "green",
+   []
+  ],
+  [
+   "not1:OUT",
+   "and1:B",
+   "green",
+   []
+  ],
+  [
+   "input1:IN1",
+   "and2:A",
+   "green",
+   []
+  ],
+  [
+   "not2:OUT",
+   "and2:B",
+   "green",
+   []
+  ],
+  [
+   "and1:OUT",
+   "not3:IN",
+   "green",
+   []
+  ],
+  [
+   "and2:OUT",
+   "not4:IN",
+   "green",
+   []
+  ],
+  [
+   "and1:OUT",
+   "and3:A",
+   "green",
+   []
+  ],
+  [
+   "not4:OUT",
+   "and3:B",
+   "green",
+   []
+  ],
+  [
+   "and2:OUT",
+   "and4:A",
+   "green",
+   []
+  ],
+  [
+   "not3:OUT",
+   "and4:B",
+   "green",
+   []
+  ],
+  [
+   "q0:Q",
+   "or1:A",
+   "green",
+   []
+  ],
+  [
+   "q7:Q",
+   "or1:B",
+   "green",
+   []
+  ],
+  [
+   "or1:OUT",
+   "not5:IN",
+   "green",
+   []
+  ],
+  [
+   "and3:OUT",
+   "and5:A",
+   "green",
+   []
+  ],
+  [
+   "not5:OUT",
+   "and5:B",
+   "green",
+   []
+  ],
+  [
+   "and4:OUT",
+   "and6:A",
+   "green",
+   []
+  ],
+  [
+   "not5:OUT",
+   "and6:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "or2:A",
+   "green",
+   []
+  ],
+  [
+   "and6:OUT",
+   "or2:B",
+   "green",
+   []
+  ],
+  [
+   "or2:OUT",
+   "not6:IN",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "not7:IN",
+   "green",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and7:A",
+   "green",
+   []
+  ],
+  [
+   "q1:Q",
+   "and7:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and8:A",
+   "green",
+   []
+  ],
+  [
+   "q0:Q",
+   "and8:B",
+   "green",
+   []
+  ],
+  [
+   "and7:OUT",
+   "or3:A",
+   "green",
+   []
+  ],
+  [
+   "and8:OUT",
+   "or3:B",
+   "green",
+   []
+  ],
+  [
+   "or3:OUT",
+   "and9:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and9:B",
+   "green",
+   []
+  ],
+  [
+   "and9:OUT",
+   "q0:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q0:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q0:Q",
+   "output1:OUT0",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and10:A",
+   "green",
+   []
+  ],
+  [
+   "q2:Q",
+   "and10:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and11:A",
+   "green",
+   []
+  ],
+  [
+   "q0:Q",
+   "and11:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and12:A",
+   "green",
+   []
+  ],
+  [
+   "q1:Q",
+   "and12:B",
+   "green",
+   []
+  ],
+  [
+   "and10:OUT",
+   "or4:A",
+   "green",
+   []
+  ],
+  [
+   "and11:OUT",
+   "or4:B",
+   "green",
+   []
+  ],
+  [
+   "or4:OUT",
+   "or5:A",
+   "green",
+   []
+  ],
+  [
+   "and12:OUT",
+   "or5:B",
+   "green",
+   []
+  ],
+  [
+   "or5:OUT",
+   "and13:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and13:B",
+   "green",
+   []
+  ],
+  [
+   "and13:OUT",
+   "q1:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q1:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q1:Q",
+   "output1:OUT1",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and14:A",
+   "green",
+   []
+  ],
+  [
+   "q3:Q",
+   "and14:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and15:A",
+   "green",
+   []
+  ],
+  [
+   "q1:Q",
+   "and15:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and16:A",
+   "green",
+   []
+  ],
+  [
+   "q2:Q",
+   "and16:B",
+   "green",
+   []
+  ],
+  [
+   "and14:OUT",
+   "or6:A",
+   "green",
+   []
+  ],
+  [
+   "and15:OUT",
+   "or6:B",
+   "green",
+   []
+  ],
+  [
+   "or6:OUT",
+   "or7:A",
+   "green",
+   []
+  ],
+  [
+   "and16:OUT",
+   "or7:B",
+   "green",
+   []
+  ],
+  [
+   "or7:OUT",
+   "and17:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and17:B",
+   "green",
+   []
+  ],
+  [
+   "and17:OUT",
+   "q2:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q2:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q2:Q",
+   "output1:OUT2",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and18:A",
+   "green",
+   []
+  ],
+  [
+   "q4:Q",
+   "and18:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and19:A",
+   "green",
+   []
+  ],
+  [
+   "q2:Q",
+   "and19:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and20:A",
+   "green",
+   []
+  ],
+  [
+   "q3:Q",
+   "and20:B",
+   "green",
+   []
+  ],
+  [
+   "and18:OUT",
+   "or8:A",
+   "green",
+   []
+  ],
+  [
+   "and19:OUT",
+   "or8:B",
+   "green",
+   []
+  ],
+  [
+   "or8:OUT",
+   "or9:A",
+   "green",
+   []
+  ],
+  [
+   "and20:OUT",
+   "or9:B",
+   "green",
+   []
+  ],
+  [
+   "or9:OUT",
+   "and21:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and21:B",
+   "green",
+   []
+  ],
+  [
+   "and21:OUT",
+   "q3:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q3:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q3:Q",
+   "output1:OUT3",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and22:A",
+   "green",
+   []
+  ],
+  [
+   "q5:Q",
+   "and22:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and23:A",
+   "green",
+   []
+  ],
+  [
+   "q3:Q",
+   "and23:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and24:A",
+   "green",
+   []
+  ],
+  [
+   "q4:Q",
+   "and24:B",
+   "green",
+   []
+  ],
+  [
+   "and22:OUT",
+   "or10:A",
+   "green",
+   []
+  ],
+  [
+   "and23:OUT",
+   "or10:B",
+   "green",
+   []
+  ],
+  [
+   "or10:OUT",
+   "or11:A",
+   "green",
+   []
+  ],
+  [
+   "and24:OUT",
+   "or11:B",
+   "green",
+   []
+  ],
+  [
+   "or11:OUT",
+   "or12:A",
+   "green",
+   []
+  ],
+  [
+   "not7:OUT",
+   "or12:B",
+   "green",
+   []
+  ],
+  [
+   "or12:OUT",
+   "q4:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q4:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q4:Q",
+   "output1:OUT4",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and25:A",
+   "green",
+   []
+  ],
+  [
+   "q6:Q",
+   "and25:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and26:A",
+   "green",
+   []
+  ],
+  [
+   "q4:Q",
+   "and26:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and27:A",
+   "green",
+   []
+  ],
+  [
+   "q5:Q",
+   "and27:B",
+   "green",
+   []
+  ],
+  [
+   "and25:OUT",
+   "or13:A",
+   "green",
+   []
+  ],
+  [
+   "and26:OUT",
+   "or13:B",
+   "green",
+   []
+  ],
+  [
+   "or13:OUT",
+   "or14:A",
+   "green",
+   []
+  ],
+  [
+   "and27:OUT",
+   "or14:B",
+   "green",
+   []
+  ],
+  [
+   "or14:OUT",
+   "and28:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and28:B",
+   "green",
+   []
+  ],
+  [
+   "and28:OUT",
+   "q5:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q5:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q5:Q",
+   "output1:OUT5",
+   "orange",
+   []
+  ],
+  [
+   "and6:OUT",
+   "and29:A",
+   "green",
+   []
+  ],
+  [
+   "q7:Q",
+   "and29:B",
+   "green",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and30:A",
+   "green",
+   []
+  ],
+  [
+   "q5:Q",
+   "and30:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and31:A",
+   "green",
+   []
+  ],
+  [
+   "q6:Q",
+   "and31:B",
+   "green",
+   []
+  ],
+  [
+   "and29:OUT",
+   "or15:A",
+   "green",
+   []
+  ],
+  [
+   "and30:OUT",
+   "or15:B",
+   "green",
+   []
+  ],
+  [
+   "or15:OUT",
+   "or16:A",
+   "green",
+   []
+  ],
+  [
+   "and31:OUT",
+   "or16:B",
+   "green",
+   []
+  ],
+  [
+   "or16:OUT",
+   "and32:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and32:B",
+   "green",
+   []
+  ],
+  [
+   "and32:OUT",
+   "q6:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q6:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q6:Q",
+   "output1:OUT6",
+   "orange",
+   []
+  ],
+  [
+   "and5:OUT",
+   "and33:A",
+   "green",
+   []
+  ],
+  [
+   "q6:Q",
+   "and33:B",
+   "green",
+   []
+  ],
+  [
+   "not6:OUT",
+   "and34:A",
+   "green",
+   []
+  ],
+  [
+   "q7:Q",
+   "and34:B",
+   "green",
+   []
+  ],
+  [
+   "and33:OUT",
+   "or17:A",
+   "green",
+   []
+  ],
+  [
+   "and34:OUT",
+   "or17:B",
+   "green",
+   []
+  ],
+  [
+   "or17:OUT",
+   "and35:A",
+   "green",
+   []
+  ],
+  [
+   "input1:RST_N",
+   "and35:B",
+   "green",
+   []
+  ],
+  [
+   "and35:OUT",
+   "q7:D",
+   "green",
+   []
+  ],
+  [
+   "input1:CLK",
+   "q7:CLK",
+   "blue",
+   []
+  ],
+  [
+   "q7:Q",
+   "output1:OUT7",
+   "orange",
+   []
+  ]
+ ]
+}
