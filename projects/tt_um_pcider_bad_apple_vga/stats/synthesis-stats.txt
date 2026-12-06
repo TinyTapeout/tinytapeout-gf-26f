@@ -1,0 +1,51 @@
+166. Printing statistics.
+
+=== tt_um_pcider_bad_apple_vga ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2709        - wires
+     2744        - wire bits
+      272        - public wires
+      307        - public wire bits
+        8        - ports
+       43        - port bits
+     2725 5.93E+04 cells
+       79 1.39E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       32  702.464   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       76 1.67E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      225  3951.36   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       62  1.5E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       82 1.62E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        9  118.541   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      141 1.24E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      298  1.9E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        6  197.568   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+        3  210.739   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      442 4.85E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+      118 1.81E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       41  810.029   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      346 4.56E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       89 1.56E+03   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       22  482.944   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+      134 2.94E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      221 3.88E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       50  1317.12   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       10   329.28   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       38  834.176   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       46 1.11E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       19  500.506   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       53  930.765   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       14  307.328   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       12   105.37   gf180mcu_fd_sc_mcu7t5v0__tiel
+        5  142.688   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       26  684.902   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+
+   Chip area for module '\tt_um_pcider_bad_apple_vga': 59349.427200
+     of which used for sequential elements: 18970.918400 (31.96%)
+
