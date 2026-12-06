@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+When you turn on input 1, it will show 'y'; turn on 2 it will show 'A'; turn on 3 it will show 'O'. It will blink with clock at 1Hz. When you press reset, no light will be on.
 
 ## How to test
 
-Explain how to use your project
+When you turn on input 1, it will show 'y'; turn on 2 it will show 'A'; turn on 3 it will show 'O'. It will blink with clock at 1Hz. When you press reset, no light will be on.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LED, clock generator, switch
