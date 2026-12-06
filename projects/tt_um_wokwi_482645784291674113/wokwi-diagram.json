@@ -1,0 +1,1842 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -94.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clock1",
+      "top": -355.2,
+      "left": -115.2,
+      "attrs": {
+        "frequency": "10000"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr2",
+      "top": -76.8,
+      "left": 565.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr1",
+      "top": -229.64,
+      "left": -115.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -187.02,
+      "left": 552.28,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw2",
+      "top": -370,
+      "left": -35.3,
+      "attrs": {
+        "value": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -349,
+      "left": 19.2,
+      "attrs": {
+        "color": "grey",
+        "label": "Step",
+        "bounce": "0",
+        "key": "s"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr3",
+      "top": -373.64,
+      "left": 105.6,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -228.13,
+      "left": 4.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -301,
+      "left": -134.4,
+      "attrs": {
+        "color": "grey",
+        "label": "RESET",
+        "bounce": "0",
+        "key": "r"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd1",
+      "top": -259.2,
+      "left": -163.8,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -208.93,
+      "left": 360,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -293.65,
+      "left": -211.2,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr5",
+      "top": -325.64,
+      "left": -230.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -96,
+      "left": -144,
+      "attrs": {
+        "text": "2. Change input values"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text2",
+      "top": -288,
+      "left": 38.4,
+      "attrs": {
+        "text": "3. Tap to advance clock"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": -432,
+      "left": -230.4,
+      "attrs": {
+        "text": "1. Simulate with the green ▶ button"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text5",
+      "top": -268.8,
+      "left": 374.4,
+      "attrs": {
+        "text": "4. Watch the outputs changing"
+      }
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc1",
+      "top": 100,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc2",
+      "top": 160,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc3",
+      "top": 220,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc4",
+      "top": 280,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc5",
+      "top": 340,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc6",
+      "top": 400,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc7",
+      "top": 460,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc8",
+      "top": 520,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc9",
+      "top": 580,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc10",
+      "top": 640,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc11",
+      "top": 700,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc12",
+      "top": 760,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc13",
+      "top": 100,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "calc14",
+      "top": 160,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc15",
+      "top": 220,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc16",
+      "top": 280,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc17",
+      "top": 340,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "calc18",
+      "top": 400,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "calc19",
+      "top": 460,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "calc20",
+      "top": 520,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "calc21",
+      "top": 580,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc22",
+      "top": 640,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc23",
+      "top": 700,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc24",
+      "top": 760,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc25",
+      "top": 100,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc26",
+      "top": 160,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc27",
+      "top": 220,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc28",
+      "top": 280,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc29",
+      "top": 340,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc30",
+      "top": 400,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc31",
+      "top": 460,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc32",
+      "top": 520,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc33",
+      "top": 580,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc34",
+      "top": 640,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc35",
+      "top": 700,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc36",
+      "top": 760,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc37",
+      "top": 100,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc38",
+      "top": 160,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc39",
+      "top": 220,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc40",
+      "top": 280,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc41",
+      "top": 340,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc42",
+      "top": 400,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc43",
+      "top": 460,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc44",
+      "top": 520,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "calc45",
+      "top": 580,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc46",
+      "top": 640,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc47",
+      "top": 700,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc48",
+      "top": 760,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc49",
+      "top": 100,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc50",
+      "top": 160,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc51",
+      "top": 220,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc52",
+      "top": 280,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc53",
+      "top": 340,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc54",
+      "top": 400,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc55",
+      "top": 460,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc56",
+      "top": 520,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc57",
+      "top": 580,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc58",
+      "top": 640,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc59",
+      "top": 700,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc60",
+      "top": 760,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc61",
+      "top": 100,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc62",
+      "top": 160,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc63",
+      "top": 220,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc64",
+      "top": 280,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc65",
+      "top": 340,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc66",
+      "top": 400,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc67",
+      "top": 460,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc68",
+      "top": 520,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc69",
+      "top": 580,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc70",
+      "top": 640,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "calc71",
+      "top": 700,
+      "left": 600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "calc72",
+      "top": 760,
+      "left": 600,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "pwr1:VCC",
+      "sw1:8a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:7a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:6a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:5a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:4a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:1a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:2a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:3a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT0",
+      "sevseg1:A",
+      "green",
+      [
+        "h21.01",
+        "v-28.8",
+        "h96"
+      ]
+    ],
+    [
+      "ttout:EXTOUT1",
+      "sevseg1:B",
+      "green",
+      [
+        "h11.41",
+        "v-48",
+        "h122.99",
+        "v41.34"
+      ]
+    ],
+    [
+      "ttout:EXTOUT2",
+      "sevseg1:C",
+      "green",
+      [
+        "h30.61",
+        "v-38.4",
+        "h115.2",
+        "v105.6",
+        "h-28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT3",
+      "sevseg1:D",
+      "green",
+      [
+        "h57.6",
+        "v57.6",
+        "h48"
+      ]
+    ],
+    [
+      "sevseg1:E",
+      "ttout:EXTOUT4",
+      "green",
+      [
+        "v9.6",
+        "h-48",
+        "v-38.4"
+      ]
+    ],
+    [
+      "ttout:EXTOUT5",
+      "sevseg1:F",
+      "green",
+      [
+        "h69.01",
+        "v-57.6",
+        "h28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT6",
+      "sevseg1:G",
+      "green",
+      [
+        "h78.61",
+        "v-57.6"
+      ]
+    ],
+    [
+      "ttout:EXTOUT7",
+      "sevseg1:DP",
+      "green",
+      [
+        "v28.8",
+        "h136.21"
+      ]
+    ],
+    [
+      "pwr2:GND",
+      "sevseg1:COM.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:1",
+      "clock1:CLK",
+      "blue",
+      [
+        "h-19.2",
+        "v-57.6"
+      ]
+    ],
+    [
+      "sw1:1b",
+      "ttin:EXTIN0",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:2b",
+      "ttin:EXTIN1",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN2",
+      "sw1:3b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN3",
+      "sw1:4b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:5b",
+      "ttin:EXTIN4",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN5",
+      "sw1:6b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:7b",
+      "ttin:EXTIN6",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:8b",
+      "ttin:EXTIN7",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:2",
+      "ttin:EXTCLK",
+      "blue",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "sw2:3",
+      "blue",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "pwr3:VCC",
+      "btn1:2.r",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn2:2.l",
+      "gnd1:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTRST_N",
+      "btn2:1.r",
+      "orange",
+      [
+        "h-38.4",
+        "v-96"
+      ]
+    ],
+    [
+      "btn2:1.l",
+      "r2:2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "pwr5:VCC",
+      "r2:1",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "calc1:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN4",
+      "calc1:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN0",
+      "calc2:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN4",
+      "calc2:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN1",
+      "calc3:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN5",
+      "calc3:B",
+      "green",
+      []
+    ],
+    [
+      "calc3:OUT",
+      "calc4:A",
+      "green",
+      []
+    ],
+    [
+      "calc2:OUT",
+      "calc4:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN1",
+      "calc5:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN5",
+      "calc5:B",
+      "green",
+      []
+    ],
+    [
+      "calc3:OUT",
+      "calc6:A",
+      "green",
+      []
+    ],
+    [
+      "calc2:OUT",
+      "calc6:B",
+      "green",
+      []
+    ],
+    [
+      "calc5:OUT",
+      "calc7:A",
+      "green",
+      []
+    ],
+    [
+      "calc6:OUT",
+      "calc7:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN2",
+      "calc8:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN6",
+      "calc8:B",
+      "green",
+      []
+    ],
+    [
+      "calc8:OUT",
+      "calc9:A",
+      "green",
+      []
+    ],
+    [
+      "calc7:OUT",
+      "calc9:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN2",
+      "calc10:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN6",
+      "calc10:B",
+      "green",
+      []
+    ],
+    [
+      "calc8:OUT",
+      "calc11:A",
+      "green",
+      []
+    ],
+    [
+      "calc7:OUT",
+      "calc11:B",
+      "green",
+      []
+    ],
+    [
+      "calc10:OUT",
+      "calc12:A",
+      "green",
+      []
+    ],
+    [
+      "calc11:OUT",
+      "calc12:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN3",
+      "calc13:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "calc13:B",
+      "green",
+      []
+    ],
+    [
+      "calc13:OUT",
+      "calc14:A",
+      "green",
+      []
+    ],
+    [
+      "calc12:OUT",
+      "calc14:B",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN3",
+      "calc15:A",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN7",
+      "calc15:B",
+      "green",
+      []
+    ],
+    [
+      "calc13:OUT",
+      "calc16:A",
+      "green",
+      []
+    ],
+    [
+      "calc12:OUT",
+      "calc16:B",
+      "green",
+      []
+    ],
+    [
+      "calc15:OUT",
+      "calc17:A",
+      "green",
+      []
+    ],
+    [
+      "calc16:OUT",
+      "calc17:B",
+      "green",
+      []
+    ],
+    [
+      "calc1:OUT",
+      "calc18:IN",
+      "green",
+      []
+    ],
+    [
+      "calc4:OUT",
+      "calc19:IN",
+      "green",
+      []
+    ],
+    [
+      "calc9:OUT",
+      "calc20:IN",
+      "green",
+      []
+    ],
+    [
+      "calc14:OUT",
+      "calc21:IN",
+      "green",
+      []
+    ],
+    [
+      "calc21:OUT",
+      "calc22:A",
+      "green",
+      []
+    ],
+    [
+      "calc20:OUT",
+      "calc22:B",
+      "green",
+      []
+    ],
+    [
+      "calc21:OUT",
+      "calc23:A",
+      "green",
+      []
+    ],
+    [
+      "calc9:OUT",
+      "calc23:B",
+      "green",
+      []
+    ],
+    [
+      "calc14:OUT",
+      "calc24:A",
+      "green",
+      []
+    ],
+    [
+      "calc20:OUT",
+      "calc24:B",
+      "green",
+      []
+    ],
+    [
+      "calc14:OUT",
+      "calc25:A",
+      "green",
+      []
+    ],
+    [
+      "calc9:OUT",
+      "calc25:B",
+      "green",
+      []
+    ],
+    [
+      "calc19:OUT",
+      "calc26:A",
+      "green",
+      []
+    ],
+    [
+      "calc18:OUT",
+      "calc26:B",
+      "green",
+      []
+    ],
+    [
+      "calc19:OUT",
+      "calc27:A",
+      "green",
+      []
+    ],
+    [
+      "calc1:OUT",
+      "calc27:B",
+      "green",
+      []
+    ],
+    [
+      "calc4:OUT",
+      "calc28:A",
+      "green",
+      []
+    ],
+    [
+      "calc18:OUT",
+      "calc28:B",
+      "green",
+      []
+    ],
+    [
+      "calc4:OUT",
+      "calc29:A",
+      "green",
+      []
+    ],
+    [
+      "calc1:OUT",
+      "calc29:B",
+      "green",
+      []
+    ],
+    [
+      "calc22:OUT",
+      "calc30:A",
+      "green",
+      []
+    ],
+    [
+      "calc26:OUT",
+      "calc30:B",
+      "green",
+      []
+    ],
+    [
+      "calc22:OUT",
+      "calc31:A",
+      "green",
+      []
+    ],
+    [
+      "calc27:OUT",
+      "calc31:B",
+      "green",
+      []
+    ],
+    [
+      "calc22:OUT",
+      "calc32:A",
+      "green",
+      []
+    ],
+    [
+      "calc28:OUT",
+      "calc32:B",
+      "green",
+      []
+    ],
+    [
+      "calc22:OUT",
+      "calc33:A",
+      "green",
+      []
+    ],
+    [
+      "calc29:OUT",
+      "calc33:B",
+      "green",
+      []
+    ],
+    [
+      "calc23:OUT",
+      "calc34:A",
+      "green",
+      []
+    ],
+    [
+      "calc26:OUT",
+      "calc34:B",
+      "green",
+      []
+    ],
+    [
+      "calc23:OUT",
+      "calc35:A",
+      "green",
+      []
+    ],
+    [
+      "calc27:OUT",
+      "calc35:B",
+      "green",
+      []
+    ],
+    [
+      "calc23:OUT",
+      "calc36:A",
+      "green",
+      []
+    ],
+    [
+      "calc28:OUT",
+      "calc36:B",
+      "green",
+      []
+    ],
+    [
+      "calc23:OUT",
+      "calc37:A",
+      "green",
+      []
+    ],
+    [
+      "calc29:OUT",
+      "calc37:B",
+      "green",
+      []
+    ],
+    [
+      "calc24:OUT",
+      "calc38:A",
+      "green",
+      []
+    ],
+    [
+      "calc26:OUT",
+      "calc38:B",
+      "green",
+      []
+    ],
+    [
+      "calc24:OUT",
+      "calc39:A",
+      "green",
+      []
+    ],
+    [
+      "calc27:OUT",
+      "calc39:B",
+      "green",
+      []
+    ],
+    [
+      "calc24:OUT",
+      "calc40:A",
+      "green",
+      []
+    ],
+    [
+      "calc28:OUT",
+      "calc40:B",
+      "green",
+      []
+    ],
+    [
+      "calc24:OUT",
+      "calc41:A",
+      "green",
+      []
+    ],
+    [
+      "calc29:OUT",
+      "calc41:B",
+      "green",
+      []
+    ],
+    [
+      "calc25:OUT",
+      "calc42:A",
+      "green",
+      []
+    ],
+    [
+      "calc26:OUT",
+      "calc42:B",
+      "green",
+      []
+    ],
+    [
+      "calc25:OUT",
+      "calc43:A",
+      "green",
+      []
+    ],
+    [
+      "calc27:OUT",
+      "calc43:B",
+      "green",
+      []
+    ],
+    [
+      "calc25:OUT",
+      "calc44:A",
+      "green",
+      []
+    ],
+    [
+      "calc28:OUT",
+      "calc44:B",
+      "green",
+      []
+    ],
+    [
+      "calc25:OUT",
+      "calc45:A",
+      "green",
+      []
+    ],
+    [
+      "calc29:OUT",
+      "calc45:B",
+      "green",
+      []
+    ],
+    [
+      "calc31:OUT",
+      "calc46:A",
+      "green",
+      []
+    ],
+    [
+      "calc34:OUT",
+      "calc46:B",
+      "green",
+      []
+    ],
+    [
+      "calc46:OUT",
+      "calc47:A",
+      "green",
+      []
+    ],
+    [
+      "calc41:OUT",
+      "calc47:B",
+      "green",
+      []
+    ],
+    [
+      "calc47:OUT",
+      "calc48:A",
+      "green",
+      []
+    ],
+    [
+      "calc43:OUT",
+      "calc48:B",
+      "green",
+      []
+    ],
+    [
+      "calc48:OUT",
+      "ttout:OUT0",
+      "green",
+      []
+    ],
+    [
+      "calc35:OUT",
+      "calc49:A",
+      "green",
+      []
+    ],
+    [
+      "calc36:OUT",
+      "calc49:B",
+      "green",
+      []
+    ],
+    [
+      "calc49:OUT",
+      "calc50:A",
+      "green",
+      []
+    ],
+    [
+      "calc41:OUT",
+      "calc50:B",
+      "green",
+      []
+    ],
+    [
+      "calc50:OUT",
+      "calc51:A",
+      "green",
+      []
+    ],
+    [
+      "calc42:OUT",
+      "calc51:B",
+      "green",
+      []
+    ],
+    [
+      "calc51:OUT",
+      "calc52:A",
+      "green",
+      []
+    ],
+    [
+      "calc44:OUT",
+      "calc52:B",
+      "green",
+      []
+    ],
+    [
+      "calc52:OUT",
+      "calc53:A",
+      "green",
+      []
+    ],
+    [
+      "calc45:OUT",
+      "calc53:B",
+      "green",
+      []
+    ],
+    [
+      "calc53:OUT",
+      "ttout:OUT1",
+      "green",
+      []
+    ],
+    [
+      "calc32:OUT",
+      "calc54:A",
+      "green",
+      []
+    ],
+    [
+      "calc42:OUT",
+      "calc54:B",
+      "green",
+      []
+    ],
+    [
+      "calc54:OUT",
+      "calc55:A",
+      "green",
+      []
+    ],
+    [
+      "calc44:OUT",
+      "calc55:B",
+      "green",
+      []
+    ],
+    [
+      "calc55:OUT",
+      "calc56:A",
+      "green",
+      []
+    ],
+    [
+      "calc45:OUT",
+      "calc56:B",
+      "green",
+      []
+    ],
+    [
+      "calc56:OUT",
+      "ttout:OUT2",
+      "green",
+      []
+    ],
+    [
+      "calc31:OUT",
+      "calc57:A",
+      "green",
+      []
+    ],
+    [
+      "calc34:OUT",
+      "calc57:B",
+      "green",
+      []
+    ],
+    [
+      "calc57:OUT",
+      "calc58:A",
+      "green",
+      []
+    ],
+    [
+      "calc37:OUT",
+      "calc58:B",
+      "green",
+      []
+    ],
+    [
+      "calc58:OUT",
+      "calc59:A",
+      "green",
+      []
+    ],
+    [
+      "calc40:OUT",
+      "calc59:B",
+      "green",
+      []
+    ],
+    [
+      "calc59:OUT",
+      "calc60:A",
+      "green",
+      []
+    ],
+    [
+      "calc45:OUT",
+      "calc60:B",
+      "green",
+      []
+    ],
+    [
+      "calc60:OUT",
+      "ttout:OUT3",
+      "green",
+      []
+    ],
+    [
+      "calc31:OUT",
+      "calc61:A",
+      "green",
+      []
+    ],
+    [
+      "calc33:OUT",
+      "calc61:B",
+      "green",
+      []
+    ],
+    [
+      "calc61:OUT",
+      "calc62:A",
+      "green",
+      []
+    ],
+    [
+      "calc34:OUT",
+      "calc62:B",
+      "green",
+      []
+    ],
+    [
+      "calc62:OUT",
+      "calc63:A",
+      "green",
+      []
+    ],
+    [
+      "calc35:OUT",
+      "calc63:B",
+      "green",
+      []
+    ],
+    [
+      "calc63:OUT",
+      "calc64:A",
+      "green",
+      []
+    ],
+    [
+      "calc37:OUT",
+      "calc64:B",
+      "green",
+      []
+    ],
+    [
+      "calc64:OUT",
+      "calc65:A",
+      "green",
+      []
+    ],
+    [
+      "calc39:OUT",
+      "calc65:B",
+      "green",
+      []
+    ],
+    [
+      "calc65:OUT",
+      "ttout:OUT4",
+      "green",
+      []
+    ],
+    [
+      "calc31:OUT",
+      "calc66:A",
+      "green",
+      []
+    ],
+    [
+      "calc32:OUT",
+      "calc66:B",
+      "green",
+      []
+    ],
+    [
+      "calc66:OUT",
+      "calc67:A",
+      "green",
+      []
+    ],
+    [
+      "calc33:OUT",
+      "calc67:B",
+      "green",
+      []
+    ],
+    [
+      "calc67:OUT",
+      "calc68:A",
+      "green",
+      []
+    ],
+    [
+      "calc37:OUT",
+      "calc68:B",
+      "green",
+      []
+    ],
+    [
+      "calc68:OUT",
+      "calc69:A",
+      "green",
+      []
+    ],
+    [
+      "calc43:OUT",
+      "calc69:B",
+      "green",
+      []
+    ],
+    [
+      "calc69:OUT",
+      "ttout:OUT5",
+      "green",
+      []
+    ],
+    [
+      "calc30:OUT",
+      "calc70:A",
+      "green",
+      []
+    ],
+    [
+      "calc31:OUT",
+      "calc70:B",
+      "green",
+      []
+    ],
+    [
+      "calc70:OUT",
+      "calc71:A",
+      "green",
+      []
+    ],
+    [
+      "calc37:OUT",
+      "calc71:B",
+      "green",
+      []
+    ],
+    [
+      "calc71:OUT",
+      "calc72:A",
+      "green",
+      []
+    ],
+    [
+      "calc42:OUT",
+      "calc72:B",
+      "green",
+      []
+    ],
+    [
+      "calc72:OUT",
+      "ttout:OUT6",
+      "green",
+      []
+    ],
+    [
+      "calc17:OUT",
+      "ttout:OUT7",
+      "green",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
