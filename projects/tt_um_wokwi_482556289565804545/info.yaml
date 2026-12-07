@@ -1,6 +1,6 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482554301434739713" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  wokwi_id: "482556289565804545" # Set this to the ID of your Wokwi project (the number from the project's URL)
   title: "Tiny Tapeout Exercise 1 WG" # Project title
   author: "Wilson" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
@@ -25,13 +25,13 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
+  uo[0]: "Segment a"
+  uo[1]: "Segment b"
+  uo[2]: "Segment c"
+  uo[3]: "Segment d"
+  uo[4]: "Segment e"
+  uo[5]: "Segment f"
+  uo[6]: "Segment g"
   uo[7]: ""
 
   # Bidirectional pins
