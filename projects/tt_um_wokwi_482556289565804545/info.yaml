@@ -1,6 +1,6 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482554301434739713" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  wokwi_id: "482556289565804545" # Set this to the ID of your Wokwi project (the number from the project's URL)
   title: "Tiny Tapeout Exercise 1 WG" # Project title
   author: "Wilson" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
