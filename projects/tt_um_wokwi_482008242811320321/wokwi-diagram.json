@@ -3130,15 +3130,15 @@
     {
       "type": "board-tt-block-bidirectional-io",
       "id": "ttio1",
-      "top": 1469.82,
-      "left": 4267.2,
+      "top": 1460.22,
+      "left": 4392,
       "attrs": { "verilogRole": "bidirectional", "verilogBit": "0" }
     },
     {
       "type": "board-tt-block-bidirectional-io",
       "id": "ttio2",
-      "top": 1508.22,
-      "left": 4267.2,
+      "top": 1498.62,
+      "left": 4401.6,
       "attrs": { "verilogRole": "bidirectional", "verilogBit": "1" }
     },
     {
@@ -3189,7 +3189,24 @@
       "top": 998.62,
       "left": 4821.35,
       "attrs": { "text": "Bidirectional I/O pins" }
-    }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 1468,
+      "left": 4052.6,
+      "rotate": 270,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 1506.4,
+      "left": 4052.6,
+      "rotate": 270,
+      "attrs": { "color": "red" }
+    },
+    { "type": "wokwi-gnd", "id": "gnd3", "top": 1564.8, "left": 4089, "attrs": {} }
   ],
   "connections": [
     [ "pwr2:VCC", "sw1:8a", "red", [ "v0" ] ],
@@ -4644,8 +4661,18 @@
     [ "j442:J", "j180:J", "green", [ "v0" ] ],
     [ "j447:J", "j185:J", "blue", [ "v0" ] ],
     [ "j454:J", "j190:J", "violet", [ "v0" ] ],
-    [ "ttio1:UIO", "or28:OUT", "green", [ "v0", "h28.8", "v-230.4" ] ],
-    [ "ttio2:UIO", "and28:OUT", "green", [ "v0", "h48", "v-201.6" ] ]
+    [ "gnd3:GND", "led2:C", "black", [ "v0" ] ],
+    [ "gnd3:GND", "led1:C", "black", [ "v0" ] ],
+    [ "led2:A", "and28:OUT", "green", [ "h268.8", "v-201.6" ] ],
+    [ "led1:A", "or28:OUT", "green", [ "h163.2", "v-259.2", "h76.8" ] ],
+    [ "ttio1:OUT", "or28:OUT", "green", [ "h-9.6", "v-220.8" ] ],
+    [ "ttio2:OUT", "and28:OUT", "green", [ "h-19.2", "v-192", "h-9.6" ] ],
+    [ "ttio3:OUT", "j152:J", "green", [ "h0" ] ],
+    [ "ttio4:OUT", "j153:J", "green", [ "h-105.6" ] ],
+    [ "j149:J", "ttio1:OE", "black", [ "v0" ] ],
+    [ "j149:J", "ttio2:OE", "black", [ "v0" ] ],
+    [ "j149:J", "ttio3:OE", "black", [ "v0" ] ],
+    [ "j149:J", "ttio4:OE", "black", [ "v0" ] ]
   ],
   "dependencies": {}
 }
