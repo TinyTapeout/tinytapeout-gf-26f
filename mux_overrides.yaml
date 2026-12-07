@@ -2,3 +2,10 @@ tt:
   analog: []
   huge_modules:
     mux_id: []
+  logo:
+    tt_logo_corner_tr: null
+    tt_logo_corner_vensa:
+      width: 220000
+      height: 220000
+      x: { anchor: 'die.right', align: 'right', offset: -26000 }
+      y: { anchor: 'die.top', align: 'top', offset: -26000 }
