@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This is a half-adder circuit, comprising an XOR gate and AND gate.
 
 ## How to test
 
-Explain how to use your project
+Refer to the truth table for a half-adder
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LEDs for visualisation, and resistors to keep the LEDs from frying are recommended.
+The alternative would be to probe OUT0 and OUT1 for signal.
