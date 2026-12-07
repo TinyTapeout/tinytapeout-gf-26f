@@ -1,8 +1,8 @@
 {
-  "app": "Tiny Tapeout main 53ac72e4",
+  "app": "custom_gds action",
   "repo": "https://github.com/pcider/tt-bad-apple-art",
-  "commit": "513462d78f54a91862b15477f9202f7d5ab069cb",
-  "workflow_url": "https://github.com/pcider/tt-bad-apple-art/actions/runs/47677038005",
+  "commit": "d3af3a0dadaa27e00da9e41f2463d421a1efb580",
+  "workflow_url": "https://github.com/pcider/tt-bad-apple-art/actions/runs/47840178846",
   "project_id": 7467,
   "sort_id": 1796538028980
 }
