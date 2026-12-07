@@ -1,12 +1,12 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482548351788981249" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "a whole new Wokwi" # Project title
+  wokwi_id: "482707805703839745" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "a whole new Wokwi Copy" # Project title
   author: "Dora" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "a random logic gate combi that reminds me of 50.002 compstruct" # One line description of what your project does
+  description: "a random logic gate combi that reminds me of 50.002 compstruct, now for divination" # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz: 5 # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "micro" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
