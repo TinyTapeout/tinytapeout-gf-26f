@@ -18,4 +18,4 @@ Use the input pins to input the number, and view the alphabet on the display.
 
 ## External hardware
 
-7-segment display (1 digit)
+No external hardware required
