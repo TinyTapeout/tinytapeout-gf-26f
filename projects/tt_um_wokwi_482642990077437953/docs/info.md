@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+you input the numbers 1-6 and it will display the corresponding numbers. 3 and 7 together gives 8, 3 and 8 together give 9 i think
 
 ## How to test
 
-Explain how to use your project
+input 1 would give 1, 2 give 2 and so on until 6. after that its input 3 and 8 to give 8, 3 and 7 to give 9.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+none for now hehe
