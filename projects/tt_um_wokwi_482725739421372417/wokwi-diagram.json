@@ -100,7 +100,8 @@
       "left": 374.4,
       "attrs": { "text": "4. Watch the outputs changing" }
     },
-    { "type": "wokwi-gate-and-2", "id": "and1", "top": -201.6, "left": 192, "attrs": {} }
+    { "type": "wokwi-gate-and-2", "id": "and1", "top": -192, "left": 182.4, "attrs": {} },
+    { "type": "wokwi-gate-xor-2", "id": "xor1", "top": -249.6, "left": 182.4, "attrs": {} }
   ],
   "connections": [
     [ "pwr1:VCC", "sw1:8a", "red", [ "v0" ] ],
@@ -145,9 +146,12 @@
     [ "ttin:EXTRST_N", "btn2:1.r", "orange", [ "h-38.4", "v-96" ] ],
     [ "btn2:1.l", "r2:2", "green", [ "h0" ] ],
     [ "pwr5:VCC", "r2:1", "red", [ "v0" ] ],
-    [ "and1:A", "ttin:IN0", "green", [ "h-86.4", "v9.6" ] ],
-    [ "and1:B", "ttin:IN1", "green", [ "h0" ] ],
-    [ "ttout:OUT0", "and1:OUT", "green", [ "h0" ] ]
+    [ "ttin:IN0", "xor1:A", "red", [ "h38.4", "v-57.6" ] ],
+    [ "and1:A", "ttin:IN0", "green", [ "h0" ] ],
+    [ "and1:B", "ttin:IN1", "green", [ "h-38.4", "v-9.6" ] ],
+    [ "xor1:B", "ttin:IN1", "red", [ "h-19.2", "v48" ] ],
+    [ "xor1:OUT", "ttout:OUT0", "orange", [ "h38.4", "v48" ] ],
+    [ "and1:OUT", "ttout:OUT1", "cyan", [ "v0" ] ]
   ],
   "dependencies": {}
 }
