@@ -1,0 +1,1154 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -94.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr2",
+      "top": -76.8,
+      "left": 1085.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr1",
+      "top": -229.64,
+      "left": -115.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -183.24,
+      "left": 1072.28,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -349,
+      "left": 19.2,
+      "attrs": {
+        "color": "grey",
+        "label": "Step",
+        "bounce": "0",
+        "key": "s"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr3",
+      "top": -373.64,
+      "left": 105.6,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -228.13,
+      "left": 4.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -301,
+      "left": -134.4,
+      "attrs": {
+        "color": "grey",
+        "label": "RESET",
+        "bounce": "0",
+        "key": "r"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd1",
+      "top": -259.2,
+      "left": -163.8,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -208.93,
+      "left": 880,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -293.65,
+      "left": -211.2,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr5",
+      "top": -325.64,
+      "left": -230.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -96,
+      "left": -144,
+      "attrs": {
+        "text": "2. Change input values"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text2",
+      "top": -288,
+      "left": 38.4,
+      "attrs": {
+        "text": "3. Press Step (or key S) to count up"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": -432,
+      "left": -230.4,
+      "attrs": {
+        "text": "1. Simulate with the green ▶ button"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text5",
+      "top": -268.8,
+      "left": 894.4,
+      "attrs": {
+        "text": "4. Watch it count 0 to 9"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rclk",
+      "top": -316.8,
+      "left": 105.6,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gndclk",
+      "top": -268.8,
+      "left": 134.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "rstinv",
+      "top": -432,
+      "left": 144,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gndff",
+      "top": -19.2,
+      "left": 201.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dsr",
+      "id": "ff0",
+      "top": -422.4,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dsr",
+      "id": "ff1",
+      "top": -326.4,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dsr",
+      "id": "ff2",
+      "top": -230.39999999999998,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-dsr",
+      "id": "ff3",
+      "top": -134.39999999999998,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x_q1q0",
+      "top": -460.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "t10",
+      "top": -412.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "t3n0",
+      "top": -364.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "n31",
+      "top": -316.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x20",
+      "top": -268.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x10",
+      "top": -220.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o21",
+      "top": -172.8,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x21",
+      "top": -124.80000000000001,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "n10",
+      "top": -76.80000000000001,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nd10",
+      "top": -28.80000000000001,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "y_n0",
+      "top": 19.19999999999999,
+      "left": 408,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "D1",
+      "top": -460.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "D2",
+      "top": -412.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "t210",
+      "top": -364.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "SA",
+      "top": -316.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "SB",
+      "top": -268.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "SC",
+      "top": -220.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "SE",
+      "top": -172.8,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "x213",
+      "top": -124.80000000000001,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "x_nd",
+      "top": -76.80000000000001,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o3n",
+      "top": -28.80000000000001,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "o3x",
+      "top": 19.19999999999999,
+      "left": 528,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "D3",
+      "top": -460.8,
+      "left": 648,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "z213",
+      "top": -412.8,
+      "left": 648,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "SF",
+      "top": -364.8,
+      "left": 648,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "SG",
+      "top": -316.8,
+      "left": 648,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "SD",
+      "top": -460.8,
+      "left": 768,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnddp",
+      "top": -57.6,
+      "left": 844.8,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "pwr1:VCC",
+      "sw1:8a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:7a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:6a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:5a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:4a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:1a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:2a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:3a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT0",
+      "sevseg1:A",
+      "green",
+      [
+        "h21.01",
+        "v-28.8",
+        "h96"
+      ]
+    ],
+    [
+      "ttout:EXTOUT1",
+      "sevseg1:B",
+      "green",
+      [
+        "h11.41",
+        "v-48",
+        "h122.99",
+        "v41.34"
+      ]
+    ],
+    [
+      "ttout:EXTOUT2",
+      "sevseg1:C",
+      "green",
+      [
+        "h30.61",
+        "v-38.4",
+        "h115.2",
+        "v105.6",
+        "h-28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT3",
+      "sevseg1:D",
+      "green",
+      [
+        "h57.6",
+        "v57.6",
+        "h48"
+      ]
+    ],
+    [
+      "sevseg1:E",
+      "ttout:EXTOUT4",
+      "green",
+      [
+        "v9.6",
+        "h-48",
+        "v-38.4"
+      ]
+    ],
+    [
+      "ttout:EXTOUT5",
+      "sevseg1:F",
+      "green",
+      [
+        "h69.01",
+        "v-57.6",
+        "h28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT6",
+      "sevseg1:G",
+      "green",
+      [
+        "h78.61",
+        "v-57.6"
+      ]
+    ],
+    [
+      "ttout:EXTOUT7",
+      "sevseg1:DP",
+      "green",
+      [
+        "v28.8",
+        "h136.21"
+      ]
+    ],
+    [
+      "pwr2:GND",
+      "sevseg1:COM.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw1:1b",
+      "ttin:EXTIN0",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:2b",
+      "ttin:EXTIN1",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN2",
+      "sw1:3b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN3",
+      "sw1:4b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:5b",
+      "ttin:EXTIN4",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN5",
+      "sw1:6b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:7b",
+      "ttin:EXTIN6",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:8b",
+      "ttin:EXTIN7",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr3:VCC",
+      "btn1:2.r",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn2:2.l",
+      "gnd1:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTRST_N",
+      "btn2:1.r",
+      "orange",
+      [
+        "h-38.4",
+        "v-96"
+      ]
+    ],
+    [
+      "btn2:1.l",
+      "r2:2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "pwr5:VCC",
+      "r2:1",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "ttin:EXTCLK",
+      "blue",
+      []
+    ],
+    [
+      "rclk:1",
+      "btn1:1.l",
+      "blue",
+      []
+    ],
+    [
+      "rclk:2",
+      "gndclk:GND",
+      "black",
+      []
+    ],
+    [
+      "ttin:RST_N",
+      "rstinv:IN",
+      "orange",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff0:CLK",
+      "blue",
+      []
+    ],
+    [
+      "rstinv:OUT",
+      "ff0:R",
+      "orange",
+      []
+    ],
+    [
+      "ff0:S",
+      "gndff:GND",
+      "black",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff1:CLK",
+      "blue",
+      []
+    ],
+    [
+      "rstinv:OUT",
+      "ff1:R",
+      "orange",
+      []
+    ],
+    [
+      "ff1:S",
+      "gndff:GND",
+      "black",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff2:CLK",
+      "blue",
+      []
+    ],
+    [
+      "rstinv:OUT",
+      "ff2:R",
+      "orange",
+      []
+    ],
+    [
+      "ff2:S",
+      "gndff:GND",
+      "black",
+      []
+    ],
+    [
+      "ttin:CLK",
+      "ff3:CLK",
+      "blue",
+      []
+    ],
+    [
+      "rstinv:OUT",
+      "ff3:R",
+      "orange",
+      []
+    ],
+    [
+      "ff3:S",
+      "gndff:GND",
+      "black",
+      []
+    ],
+    [
+      "ff1:Q",
+      "x_q1q0:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "x_q1q0:B",
+      "green",
+      []
+    ],
+    [
+      "x_q1q0:OUT",
+      "D1:A",
+      "green",
+      []
+    ],
+    [
+      "ff3:NOTQ",
+      "D1:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "t10:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "t10:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "D2:A",
+      "green",
+      []
+    ],
+    [
+      "t10:OUT",
+      "D2:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "t210:A",
+      "green",
+      []
+    ],
+    [
+      "t10:OUT",
+      "t210:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "t3n0:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:NOTQ",
+      "t3n0:B",
+      "green",
+      []
+    ],
+    [
+      "t210:OUT",
+      "D3:A",
+      "green",
+      []
+    ],
+    [
+      "t3n0:OUT",
+      "D3:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:NOTQ",
+      "n31:A",
+      "green",
+      []
+    ],
+    [
+      "ff1:NOTQ",
+      "n31:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "x20:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "x20:B",
+      "green",
+      []
+    ],
+    [
+      "n31:OUT",
+      "SA:A",
+      "green",
+      []
+    ],
+    [
+      "x20:OUT",
+      "SA:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "x10:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "x10:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "SB:A",
+      "green",
+      []
+    ],
+    [
+      "x10:OUT",
+      "SB:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "SC:A",
+      "green",
+      []
+    ],
+    [
+      "y_n0:OUT",
+      "SC:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:NOTQ",
+      "o21:A",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "o21:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:NOTQ",
+      "SE:A",
+      "green",
+      []
+    ],
+    [
+      "o21:OUT",
+      "SE:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "x21:A",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "x21:B",
+      "green",
+      []
+    ],
+    [
+      "x21:OUT",
+      "x213:A",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "x213:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "z213:A",
+      "green",
+      []
+    ],
+    [
+      "x213:OUT",
+      "z213:B",
+      "green",
+      []
+    ],
+    [
+      "SE:OUT",
+      "SD:A",
+      "green",
+      []
+    ],
+    [
+      "z213:OUT",
+      "SD:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:NOTQ",
+      "n10:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:NOTQ",
+      "n10:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "nd10:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:Q",
+      "nd10:B",
+      "green",
+      []
+    ],
+    [
+      "ff2:Q",
+      "x_nd:A",
+      "green",
+      []
+    ],
+    [
+      "nd10:OUT",
+      "x_nd:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "o3n:A",
+      "green",
+      []
+    ],
+    [
+      "n10:OUT",
+      "o3n:B",
+      "green",
+      []
+    ],
+    [
+      "o3n:OUT",
+      "SF:A",
+      "green",
+      []
+    ],
+    [
+      "x_nd:OUT",
+      "SF:B",
+      "green",
+      []
+    ],
+    [
+      "ff1:Q",
+      "y_n0:A",
+      "green",
+      []
+    ],
+    [
+      "ff0:NOTQ",
+      "y_n0:B",
+      "green",
+      []
+    ],
+    [
+      "ff3:Q",
+      "o3x:A",
+      "green",
+      []
+    ],
+    [
+      "x21:OUT",
+      "o3x:B",
+      "green",
+      []
+    ],
+    [
+      "o3x:OUT",
+      "SG:A",
+      "green",
+      []
+    ],
+    [
+      "y_n0:OUT",
+      "SG:B",
+      "green",
+      []
+    ],
+    [
+      "ff0:NOTQ",
+      "ff0:D",
+      "violet",
+      []
+    ],
+    [
+      "D1:OUT",
+      "ff1:D",
+      "violet",
+      []
+    ],
+    [
+      "D2:OUT",
+      "ff2:D",
+      "violet",
+      []
+    ],
+    [
+      "D3:OUT",
+      "ff3:D",
+      "violet",
+      []
+    ],
+    [
+      "SA:OUT",
+      "ttout:OUT0",
+      "violet",
+      []
+    ],
+    [
+      "SB:OUT",
+      "ttout:OUT1",
+      "violet",
+      []
+    ],
+    [
+      "SC:OUT",
+      "ttout:OUT2",
+      "violet",
+      []
+    ],
+    [
+      "SD:OUT",
+      "ttout:OUT3",
+      "violet",
+      []
+    ],
+    [
+      "SE:OUT",
+      "ttout:OUT4",
+      "violet",
+      []
+    ],
+    [
+      "SF:OUT",
+      "ttout:OUT5",
+      "violet",
+      []
+    ],
+    [
+      "SG:OUT",
+      "ttout:OUT6",
+      "violet",
+      []
+    ],
+    [
+      "ttout:OUT7",
+      "gnddp:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
