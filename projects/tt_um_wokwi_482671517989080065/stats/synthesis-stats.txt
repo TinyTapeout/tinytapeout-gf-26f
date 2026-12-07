@@ -1,0 +1,156 @@
+96. Printing statistics.
+
+=== and_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        3        - wires
+        3        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        1   17.562 cells
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__and2_1
+
+   Chip area for module '\and_cell': 17.561600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== dff_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        4        - wires
+        4        - wire bits
+        4        - public wires
+        4        - public wire bits
+        4        - ports
+        4        - port bits
+        2   72.442 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        1   63.661   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+
+   Chip area for module '\dff_cell': 72.441600
+     of which used for sequential elements: 63.660800 (87.88%)
+
+=== not_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        2        - wires
+        2        - wire bits
+        2        - public wires
+        2        - public wire bits
+        2        - ports
+        2        - port bits
+        1    8.781 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+   Chip area for module '\not_cell': 8.780800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== or_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        3        - wires
+        3        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        1   17.562 cells
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__or2_1
+
+   Chip area for module '\or_cell': 17.561600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_wokwi_482671517989080065 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      238        - wires
+      273        - wire bits
+      236        - public wires
+      271        - public wire bits
+        8        - ports
+       43        - port bits
+       26  263.424 cells
+        8   105.37   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+      228        - submodules
+      134        -   and_cell
+       30        -   dff_cell
+       14        -   not_cell
+       32        -   or_cell
+       18        -   xor_cell
+
+   Chip area for module '\tt_um_wokwi_482671517989080065': 263.424000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== xor_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        3        - wires
+        3        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        1   26.342 cells
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+
+   Chip area for module '\xor_cell': 26.342400
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+      284 5.95E+03 tt_um_wokwi_482671517989080065
+        1   17.562 and_cell
+        2   72.442 dff_cell
+        1    8.781 not_cell
+        1   17.562 or_cell
+        1   26.342 xor_cell
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+      938        - wires
+      973        - wire bits
+      936        - public wires
+      971        - public wire bits
+      708        - ports
+      743        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+      284 5.95E+03 cells
+      134 2.35E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        8   105.37   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       44  386.355   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       30 1.91E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       32  561.971   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+       18  474.163   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+      228 5.69E+03 submodules
+      134 2.35E+03   and_cell
+       30 2.17E+03   dff_cell
+       14  122.931   not_cell
+       32  561.971   or_cell
+       18  474.163   xor_cell
+
+   Chip area for top module '\tt_um_wokwi_482671517989080065': 5948.992000
+     of which used for sequential elements: 1909.824000 (32.10%)
+
