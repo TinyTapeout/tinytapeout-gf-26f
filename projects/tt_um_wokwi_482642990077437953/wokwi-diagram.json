@@ -24,7 +24,7 @@
       "type": "wokwi-7segment",
       "id": "sevseg1",
       "top": -206.22,
-      "left": 1166.68,
+      "left": 1157.08,
       "attrs": { "common": "cathode" }
     },
     {
