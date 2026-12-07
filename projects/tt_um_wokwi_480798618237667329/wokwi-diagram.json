@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -94.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "wokwi-gnd", "id": "pwr2", "top": -124.8, "left": 805.8, "attrs": {} },
+    { "type": "wokwi-vcc", "id": "pwr1", "top": -229.64, "left": -115.2, "attrs": {} },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -228.13,
+      "left": 4.8,
+      "attrs": { "verilogRole": "input" }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -228.13,
+      "left": 638.4,
+      "attrs": { "verilogRole": "output" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -221.6,
+      "left": 813,
+      "rotate": 90,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -192.8,
+      "left": 813,
+      "rotate": 90,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -164,
+      "left": 813,
+      "rotate": 90,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    { "type": "wokwi-gate-xor-2", "id": "xor1", "top": -220.8, "left": 230.4, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "and1", "top": -153.6, "left": 374.4, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "and2", "top": -153.6, "left": 230.4, "attrs": {} },
+    { "type": "wokwi-gate-xor-2", "id": "xor2", "top": -211.2, "left": 374.4, "attrs": {} },
+    { "type": "wokwi-gate-or-2", "id": "or1", "top": -182.4, "left": 489.6, "attrs": {} },
+    { "type": "wokwi-gate-xor-2", "id": "xor3", "top": -76.8, "left": 230.4, "attrs": {} },
+    { "type": "wokwi-gate-xor-2", "id": "xor4", "top": -67.2, "left": 374.4, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "and3", "top": -28.8, "left": 230.4, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "and4", "top": -9.6, "left": 374.4, "attrs": {} },
+    { "type": "wokwi-gate-or-2", "id": "or2", "top": -48, "left": 489.6, "attrs": {} },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_xor1",
+      "top": -249.6,
+      "left": 240,
+      "attrs": { "text": "XOR1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_and2",
+      "top": -182.4,
+      "left": 240,
+      "attrs": { "text": "AND1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_xor2",
+      "top": -230.4,
+      "left": 384,
+      "attrs": { "text": "XOR2", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_and1",
+      "top": -172.8,
+      "left": 374.4,
+      "attrs": { "text": "AND2", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_or1",
+      "top": -211.2,
+      "left": 499.2,
+      "attrs": { "text": "OR1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_xor3",
+      "top": -100.8,
+      "left": 234.4,
+      "attrs": { "text": "XOR3", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_and3",
+      "top": -48,
+      "left": 230.4,
+      "attrs": { "text": "AND3", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_xor4",
+      "top": -91.2,
+      "left": 378.4,
+      "attrs": { "text": "XOR4", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_and4",
+      "top": -33.6,
+      "left": 378.4,
+      "attrs": { "text": "AND4", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_or2",
+      "top": -72,
+      "left": 493.6,
+      "attrs": { "text": "OR2", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_in0",
+      "top": -112,
+      "left": 0,
+      "attrs": { "text": "sw1=A0", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_in1",
+      "top": -96,
+      "left": 0,
+      "attrs": { "text": "sw2=B0", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_in2",
+      "top": -76.8,
+      "left": 0,
+      "attrs": { "text": "sw3=Cin", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_in3",
+      "top": -57.6,
+      "left": 0,
+      "attrs": { "text": "sw4=A1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_in4",
+      "top": -38.4,
+      "left": 0,
+      "attrs": { "text": "sw5=B1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_led1",
+      "top": -223.6,
+      "left": 835,
+      "attrs": { "text": "S0", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_led2",
+      "top": -194.8,
+      "left": 835,
+      "attrs": { "text": "S1", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_led3",
+      "top": -166,
+      "left": 835,
+      "attrs": { "text": "Cout", "size": "10" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "lbl_c1",
+      "top": -192,
+      "left": 556.8,
+      "attrs": { "text": "C1", "size": "10" }
+    }
+  ],
+  "connections": [
+    [ "pwr1:VCC", "sw1:8a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:7a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:6a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:5a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:4a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:1a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:2a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:3a", "red", [ "v0" ] ],
+    [ "sw1:1b", "ttin:EXTIN0", "green", [ "h0" ] ],
+    [ "sw1:2b", "ttin:EXTIN1", "green", [ "h0" ] ],
+    [ "ttin:EXTIN2", "sw1:3b", "green", [ "h0" ] ],
+    [ "ttin:EXTIN3", "sw1:4b", "green", [ "h0" ] ],
+    [ "sw1:5b", "ttin:EXTIN4", "green", [ "h0" ] ],
+    [ "ttin:EXTIN5", "sw1:6b", "green", [ "h0" ] ],
+    [ "sw1:7b", "ttin:EXTIN6", "green", [ "h0" ] ],
+    [ "sw1:8b", "ttin:EXTIN7", "green", [ "v0" ] ],
+    [ "ttout:EXTOUT0", "led1:A", "green", [ "h67.2", "v-48" ] ],
+    [ "led1:C", "pwr2:GND", "green", [ "v0" ] ],
+    [ "led2:A", "ttout:EXTOUT1", "green", [ "v0" ] ],
+    [ "led2:C", "pwr2:GND", "green", [ "v0" ] ],
+    [ "led3:A", "ttout:EXTOUT2", "green", [ "v0" ] ],
+    [ "led3:C", "pwr2:GND", "green", [ "v0" ] ],
+    [ "ttin:IN0", "xor1:A", "green", [ "h9.6", "v-19.2" ] ],
+    [ "ttin:IN1", "xor1:B", "green", [ "h9.6", "v-9.6" ] ],
+    [ "and2:A", "ttin:IN0", "green", [ "h-67.2", "v-38.4", "h-76.8" ] ],
+    [ "and2:B", "ttin:IN1", "green", [ "h-76.8", "v-48" ] ],
+    [ "and2:OUT", "or1:B", "green", [ "v28.8", "h153.6" ] ],
+    [ "xor1:OUT", "xor2:A", "green", [ "v0" ] ],
+    [ "and1:A", "xor2:A", "green", [ "h0", "v-57.6" ] ],
+    [ "ttin:IN2", "and1:B", "green", [ "h240", "v0", "h9.6", "v19.2" ] ],
+    [ "xor2:B", "ttin:IN2", "green", [ "h-19.2", "v19.2" ] ],
+    [ "and1:OUT", "or1:A", "green", [ "v0" ] ],
+    [ "xor2:OUT", "ttout:OUT0", "green", [ "h134.4", "v-9.6" ] ],
+    [ "ttin:IN3", "xor3:A", "green", [ "h38.4", "v38.4" ] ],
+    [ "and3:A", "ttin:IN3", "green", [ "h-86.4", "v-48" ] ],
+    [ "ttin:IN4", "xor3:B", "green", [ "h19.2", "v67.2" ] ],
+    [ "and3:B", "ttin:IN4", "green", [ "h-105.6", "v-48" ] ],
+    [ "xor3:OUT", "xor4:A", "green", [ "v0", "h19.2", "v-9.6" ] ],
+    [ "and4:A", "xor3:OUT", "green", [ "h-28.8", "v-57.6" ] ],
+    [ "or1:OUT", "xor4:B", "green", [ "h9.6", "v67.2", "h-259.2", "v48" ] ],
+    [ "and4:B", "or1:OUT", "green", [ "h-38.4", "v-115.2", "h259.2", "v-67.2" ] ],
+    [ "and4:OUT", "or2:A", "green", [ "v-9.6", "v-38.4" ] ],
+    [ "and3:OUT", "or2:B", "green", [ "v48", "h153.6", "v-57.6" ] ],
+    [ "xor4:OUT", "ttout:OUT1", "green", [ "h144", "v-134.4" ] ],
+    [ "or2:OUT", "ttout:OUT2", "green", [ "h48", "v-105.6", "v-48" ] ]
+  ],
+  "dependencies": {}
+}
