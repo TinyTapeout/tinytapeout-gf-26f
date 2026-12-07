@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482008433595566081" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "Moew1" # Project title
+  wokwi_id: "482709190244813825" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "adder" # Project title
   author: "szf" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "s" # One line description of what your project does
+  description: "4-bit adder" # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
@@ -15,14 +15,14 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "1"
+  ui[1]: "2"
+  ui[2]: "3"
+  ui[3]: "4"
+  ui[4]: "1"
+  ui[5]: "2"
+  ui[6]: "3"
+  ui[7]: "4"
 
   # Outputs
   uo[0]: ""
