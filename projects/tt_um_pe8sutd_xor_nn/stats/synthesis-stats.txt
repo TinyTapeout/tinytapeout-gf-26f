@@ -1,0 +1,24 @@
+110. Printing statistics.
+
+=== tt_um_pe8sutd_xor_nn ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       10        - wires
+       45        - wire bits
+        9        - public wires
+       44        - public wire bits
+        8        - ports
+       43        - port bits
+       26  250.253 cells
+        3   39.514   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        2   21.952   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
+       17  149.274   gf180mcu_fd_sc_mcu7t5v0__tiel
+
+   Chip area for module '\tt_um_pe8sutd_xor_nn': 250.252800
+     of which used for sequential elements: 0.000000 (0.00%)
+
