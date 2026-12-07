@@ -9,11 +9,16 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Hopefully this adds 2 two bit numbers on lines 1-2 and 3-4, amoung other things.
+Slow oscilator for eyes on line 0
 
 ## How to test
 
-Explain how to use your project
+8 switches on line 0-7
+0: High for oscilator, low to off
+in12: num 1
+in34: num 2
+out123: 001 = 4 
 
 ## External hardware
 
